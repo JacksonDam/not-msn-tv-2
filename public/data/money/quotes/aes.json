@@ -6,19 +6,28 @@
   },
   "name": "THE AES CORPORATION",
   "price": 15.04,
-  "previousClose": 15.03,
+  "previousClose": 15.04,
   "dayHigh": 15.05,
   "dayLow": 15.03,
-  "change": 0.009999999999999787,
-  "changePercent": 0.06653359946772978,
+  "change": 0,
+  "changePercent": 0,
   "currency": "USD",
   "exchangeName": "NYQ",
   "marketState": "",
-  "series": [],
+  "series": [
+    {
+      "timestamp": 1796308200,
+      "close": 15.039999961853027
+    },
+    {
+      "timestamp": 1796309100,
+      "close": 15.039999961853027
+    }
+  ],
   "news": {
     "title": "AM Best Affirms Credit Ratings of AES Global Insurance Company, LLC",
     "publisher": "Business Wire",
     "publishedAt": "2026-12-02T21:25:00.000Z"
   },
-  "generatedAt": "2026-12-03T13:22:35.210Z"
+  "generatedAt": "2026-12-04T08:39:27.594Z"
 }
