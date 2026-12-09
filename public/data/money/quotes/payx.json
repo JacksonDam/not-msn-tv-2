@@ -5,12 +5,12 @@
     "displaySymbol": "$PAYX"
   },
   "name": "PAYCHEX, INC.",
-  "price": 116.255,
+  "price": 115.8,
   "previousClose": 115.92,
   "dayHigh": 116.645,
   "dayLow": 115.59,
-  "change": 0.33499999999999375,
-  "changePercent": 0.2889924085576206,
+  "change": -0.12000000000000455,
+  "changePercent": -0.10351966873706395,
   "currency": "USD",
   "exchangeName": "NMS",
   "marketState": "",
@@ -300,8 +300,36 @@
       "close": 116.22000122070312
     },
     {
-      "timestamp": 1796761550,
-      "close": 116.25499725341797
+      "timestamp": 1796761500,
+      "close": 116.33000183105469
+    },
+    {
+      "timestamp": 1796761800,
+      "close": 116.11499786376953
+    },
+    {
+      "timestamp": 1796762100,
+      "close": 116.08000183105469
+    },
+    {
+      "timestamp": 1796762400,
+      "close": 116.16000366210938
+    },
+    {
+      "timestamp": 1796762700,
+      "close": 116.13999938964844
+    },
+    {
+      "timestamp": 1796763000,
+      "close": 115.94999694824219
+    },
+    {
+      "timestamp": 1796763300,
+      "close": 115.79000091552734
+    },
+    {
+      "timestamp": 1796763600,
+      "close": 115.80000305175781
     }
   ],
   "news": {
@@ -309,5 +337,5 @@
     "publisher": "24/7 Wall St.",
     "publishedAt": "2026-12-08T19:29:33.000Z"
   },
-  "generatedAt": "2026-12-08T20:25:53.265Z"
+  "generatedAt": "2026-12-09T05:43:41.461Z"
 }

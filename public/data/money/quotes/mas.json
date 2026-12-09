@@ -5,12 +5,12 @@
     "displaySymbol": "$MAS"
   },
   "name": "MASCO CORPORATION",
-  "price": 85.33,
+  "price": 85.24,
   "previousClose": 85.7,
   "dayHigh": 86.04,
   "dayLow": 84.36,
-  "change": -0.37000000000000455,
-  "changePercent": -0.4317386231038559,
+  "change": -0.46000000000000796,
+  "changePercent": -0.5367561260210127,
   "currency": "USD",
   "exchangeName": "NYQ",
   "marketState": "",
@@ -297,11 +297,39 @@
     },
     {
       "timestamp": 1796761200,
+      "close": 85.32499694824219
+    },
+    {
+      "timestamp": 1796761500,
+      "close": 85.3949966430664
+    },
+    {
+      "timestamp": 1796761800,
+      "close": 85.49500274658203
+    },
+    {
+      "timestamp": 1796762100,
+      "close": 85.44000244140625
+    },
+    {
+      "timestamp": 1796762400,
+      "close": 85.33999633789062
+    },
+    {
+      "timestamp": 1796762700,
+      "close": 85.37000274658203
+    },
+    {
+      "timestamp": 1796763000,
       "close": 85.30999755859375
     },
     {
-      "timestamp": 1796761513,
-      "close": 85.33000183105469
+      "timestamp": 1796763300,
+      "close": 85.25
+    },
+    {
+      "timestamp": 1796763600,
+      "close": 85.23999786376953
     }
   ],
   "news": {
@@ -309,5 +337,5 @@
     "publisher": "Zacks",
     "publishedAt": "2026-11-27T15:30:16.000Z"
   },
-  "generatedAt": "2026-12-08T20:25:41.626Z"
+  "generatedAt": "2026-12-09T05:43:28.862Z"
 }

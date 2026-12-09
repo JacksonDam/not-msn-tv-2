@@ -5,12 +5,12 @@
     "displaySymbol": "$XYZ"
   },
   "name": "BLOCK, INC.",
-  "price": 77.96,
+  "price": 77.84,
   "previousClose": 77.87,
   "dayHigh": 79.18,
   "dayLow": 76.31,
-  "change": 0.0899999999999892,
-  "changePercent": 0.11557724412480956,
+  "change": -0.030000000000001137,
+  "changePercent": -0.03852574804160926,
   "currency": "USD",
   "exchangeName": "NYQ",
   "marketState": "",
@@ -300,8 +300,36 @@
       "close": 77.94000244140625
     },
     {
-      "timestamp": 1796761557,
-      "close": 77.95999908447266
+      "timestamp": 1796761500,
+      "close": 77.93000030517578
+    },
+    {
+      "timestamp": 1796761800,
+      "close": 77.8949966430664
+    },
+    {
+      "timestamp": 1796762100,
+      "close": 77.7699966430664
+    },
+    {
+      "timestamp": 1796762400,
+      "close": 77.79000091552734
+    },
+    {
+      "timestamp": 1796762700,
+      "close": 77.6500015258789
+    },
+    {
+      "timestamp": 1796763000,
+      "close": 77.45999908447266
+    },
+    {
+      "timestamp": 1796763300,
+      "close": 77.83999633789062
+    },
+    {
+      "timestamp": 1796763600,
+      "close": 77.83999633789062
     }
   ],
   "news": {
@@ -309,5 +337,5 @@
     "publisher": "TheStreet",
     "publishedAt": "2026-12-08T19:30:00.000Z"
   },
-  "generatedAt": "2026-12-08T20:26:22.429Z"
+  "generatedAt": "2026-12-09T05:44:13.556Z"
 }
