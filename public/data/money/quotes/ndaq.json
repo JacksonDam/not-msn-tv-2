@@ -5,12 +5,12 @@
     "displaySymbol": "$NDAQ"
   },
   "name": "NASDAQ, INC.",
-  "price": 111.3,
+  "price": 111.33,
   "previousClose": 112.17,
   "dayHigh": 112.94,
-  "dayLow": 111.25,
-  "change": -0.8700000000000045,
-  "changePercent": -0.775608451457613,
+  "dayLow": 111.21,
+  "change": -0.8400000000000034,
+  "changePercent": -0.7488633324418323,
   "currency": "USD",
   "exchangeName": "NMS",
   "marketState": "",
@@ -321,17 +321,21 @@
     },
     {
       "timestamp": 1797022200,
-      "close": 111.30999755859375
+      "close": 111.29000091552734
     },
     {
-      "timestamp": 1797022374,
+      "timestamp": 1797022500,
       "close": 111.30000305175781
+    },
+    {
+      "timestamp": 1797022800,
+      "close": 111.33000183105469
     }
   ],
   "news": {
-    "title": "Is Nasdaq Stock Outperforming the S&P 500?",
-    "publisher": "Barchart",
-    "publishedAt": "2026-12-11T13:23:06.000Z"
+    "title": "Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index®",
+    "publisher": "GlobeNewswire",
+    "publishedAt": "2026-12-12T01:00:00.000Z"
   },
-  "generatedAt": "2026-12-11T20:52:56.907Z"
+  "generatedAt": "2026-12-12T11:04:42.326Z"
 }

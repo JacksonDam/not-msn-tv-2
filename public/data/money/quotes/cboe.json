@@ -5,12 +5,12 @@
     "displaySymbol": "$CBOE"
   },
   "name": "CBOE GLOBAL MARKETS, INC.",
-  "price": 372.11,
+  "price": 374.47,
   "previousClose": 373.58,
   "dayHigh": 376.785,
   "dayLow": 370.05,
-  "change": -1.4699999999999704,
-  "changePercent": -0.39349001552544854,
+  "change": 0.8900000000000432,
+  "changePercent": 0.23823545157664844,
   "currency": "USD",
   "exchangeName": "BTS",
   "marketState": "",
@@ -320,8 +320,16 @@
       "close": 372.45001220703125
     },
     {
-      "timestamp": 1797022241,
-      "close": 372.1099853515625
+      "timestamp": 1797022200,
+      "close": 372.54998779296875
+    },
+    {
+      "timestamp": 1797022500,
+      "close": 373.760009765625
+    },
+    {
+      "timestamp": 1797022800,
+      "close": 374.4700012207031
     }
   ],
   "news": {
@@ -329,5 +337,5 @@
     "publisher": "MT Newswires",
     "publishedAt": "2026-12-11T12:55:03.000Z"
   },
-  "generatedAt": "2026-12-11T20:51:31.586Z"
+  "generatedAt": "2026-12-12T11:03:46.311Z"
 }

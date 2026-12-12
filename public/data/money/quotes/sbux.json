@@ -5,12 +5,12 @@
     "displaySymbol": "$SBUX"
   },
   "name": "STARBUCKS CORPORATION",
-  "price": 102.75,
+  "price": 102.76,
   "previousClose": 104.19,
   "dayHigh": 105.28,
-  "dayLow": 102.73,
-  "change": -1.4399999999999977,
-  "changePercent": -1.3820904117477664,
+  "dayLow": 102.59,
+  "change": -1.4299999999999926,
+  "changePercent": -1.3724925616661796,
   "currency": "USD",
   "exchangeName": "NMS",
   "marketState": "",
@@ -321,13 +321,21 @@
     },
     {
       "timestamp": 1797022200,
-      "close": 102.73999786376953
+      "close": 102.58000183105469
     },
     {
-      "timestamp": 1797022398,
-      "close": 102.75
+      "timestamp": 1797022500,
+      "close": 102.7300033569336
+    },
+    {
+      "timestamp": 1797022800,
+      "close": 102.76000213623047
     }
   ],
-  "news": null,
-  "generatedAt": "2026-12-11T20:53:22.838Z"
+  "news": {
+    "title": "Best Buy Nominates Starbucks CTO Anand Varadarajan for Board Seat",
+    "publisher": "MT Newswires",
+    "publishedAt": "2026-12-11T21:29:54.000Z"
+  },
+  "generatedAt": "2026-12-12T11:04:59.187Z"
 }

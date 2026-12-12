@@ -5,12 +5,12 @@
     "displaySymbol": "$LIN"
   },
   "name": "LINDE PLC",
-  "price": 505.02,
+  "price": 504.56,
   "previousClose": 507.98,
   "dayHigh": 511.969,
-  "dayLow": 504.87,
-  "change": -2.9600000000000364,
-  "changePercent": -0.582700106303405,
+  "dayLow": 504,
+  "change": -3.420000000000016,
+  "changePercent": -0.6732548525532532,
   "currency": "USD",
   "exchangeName": "NMS",
   "marketState": "",
@@ -321,11 +321,15 @@
     },
     {
       "timestamp": 1797022200,
-      "close": 505
+      "close": 504.635009765625
     },
     {
-      "timestamp": 1797022360,
-      "close": 505.0199890136719
+      "timestamp": 1797022500,
+      "close": 504.42999267578125
+    },
+    {
+      "timestamp": 1797022800,
+      "close": 504.55999755859375
     }
   ],
   "news": {
@@ -333,5 +337,5 @@
     "publisher": "GlobeNewswire",
     "publishedAt": "2026-12-11T15:00:00.000Z"
   },
-  "generatedAt": "2026-12-11T20:52:41.255Z"
+  "generatedAt": "2026-12-12T11:04:33.131Z"
 }
