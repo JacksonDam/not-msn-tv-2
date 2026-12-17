@@ -5,12 +5,12 @@
     "displaySymbol": "$BA"
   },
   "name": "THE BOEING COMPANY",
-  "price": 152.29,
+  "price": 152.26,
   "previousClose": 150.52,
-  "dayHigh": 153.17,
+  "dayHigh": 153.33,
   "dayLow": 150,
-  "change": 1.7699999999999818,
-  "changePercent": 1.175923465320211,
+  "change": 1.7399999999999807,
+  "changePercent": 1.1559925591283422,
   "currency": "USD",
   "exchangeName": "NYQ",
   "marketState": "",
@@ -105,25 +105,233 @@
     },
     {
       "timestamp": 1797524400,
-      "close": 152.41250610351562
+      "close": 152.38999938964844
     },
     {
       "timestamp": 1797524700,
-      "close": 152.28500366210938
+      "close": 152.27999877929688
     },
     {
       "timestamp": 1797525000,
-      "close": 152.30499267578125
+      "close": 152.48048400878906
     },
     {
-      "timestamp": 1797525163,
-      "close": 152.2899932861328
+      "timestamp": 1797525300,
+      "close": 152.5050048828125
+    },
+    {
+      "timestamp": 1797525600,
+      "close": 152.92999267578125
+    },
+    {
+      "timestamp": 1797525900,
+      "close": 152.97000122070312
+    },
+    {
+      "timestamp": 1797526200,
+      "close": 153.0399932861328
+    },
+    {
+      "timestamp": 1797526500,
+      "close": 153.2624969482422
+    },
+    {
+      "timestamp": 1797526800,
+      "close": 153.2449951171875
+    },
+    {
+      "timestamp": 1797527100,
+      "close": 153.1750030517578
+    },
+    {
+      "timestamp": 1797527400,
+      "close": 152.89999389648438
+    },
+    {
+      "timestamp": 1797527700,
+      "close": 152.42999267578125
+    },
+    {
+      "timestamp": 1797528000,
+      "close": 152.36000061035156
+    },
+    {
+      "timestamp": 1797528300,
+      "close": 152.11000061035156
+    },
+    {
+      "timestamp": 1797528600,
+      "close": 151.86000061035156
+    },
+    {
+      "timestamp": 1797528900,
+      "close": 151.67999267578125
+    },
+    {
+      "timestamp": 1797529200,
+      "close": 152.28500366210938
+    },
+    {
+      "timestamp": 1797529500,
+      "close": 152.5500030517578
+    },
+    {
+      "timestamp": 1797529800,
+      "close": 152.5399932861328
+    },
+    {
+      "timestamp": 1797530100,
+      "close": 152.44500732421875
+    },
+    {
+      "timestamp": 1797530400,
+      "close": 152.76939392089844
+    },
+    {
+      "timestamp": 1797530700,
+      "close": 152.9199981689453
+    },
+    {
+      "timestamp": 1797531000,
+      "close": 153.25999450683594
+    },
+    {
+      "timestamp": 1797531300,
+      "close": 153.08999633789062
+    },
+    {
+      "timestamp": 1797531600,
+      "close": 152.77000427246094
+    },
+    {
+      "timestamp": 1797531900,
+      "close": 152.63999938964844
+    },
+    {
+      "timestamp": 1797532200,
+      "close": 152.67999267578125
+    },
+    {
+      "timestamp": 1797532500,
+      "close": 152.80999755859375
+    },
+    {
+      "timestamp": 1797532800,
+      "close": 152.77000427246094
+    },
+    {
+      "timestamp": 1797533100,
+      "close": 152.89999389648438
+    },
+    {
+      "timestamp": 1797533400,
+      "close": 152.9499969482422
+    },
+    {
+      "timestamp": 1797533700,
+      "close": 152.93499755859375
+    },
+    {
+      "timestamp": 1797534000,
+      "close": 152.6999969482422
+    },
+    {
+      "timestamp": 1797534300,
+      "close": 152.58990478515625
+    },
+    {
+      "timestamp": 1797534600,
+      "close": 152.8800048828125
+    },
+    {
+      "timestamp": 1797534900,
+      "close": 152.71499633789062
+    },
+    {
+      "timestamp": 1797535200,
+      "close": 152.52000427246094
+    },
+    {
+      "timestamp": 1797535500,
+      "close": 152.27999877929688
+    },
+    {
+      "timestamp": 1797535800,
+      "close": 152.10000610351562
+    },
+    {
+      "timestamp": 1797536100,
+      "close": 152.05999755859375
+    },
+    {
+      "timestamp": 1797536400,
+      "close": 152.2449951171875
+    },
+    {
+      "timestamp": 1797536700,
+      "close": 152.33999633789062
+    },
+    {
+      "timestamp": 1797537000,
+      "close": 152.3249969482422
+    },
+    {
+      "timestamp": 1797537300,
+      "close": 152.3699951171875
+    },
+    {
+      "timestamp": 1797537600,
+      "close": 152.40499877929688
+    },
+    {
+      "timestamp": 1797537900,
+      "close": 152.55999755859375
+    },
+    {
+      "timestamp": 1797538200,
+      "close": 152.68499755859375
+    },
+    {
+      "timestamp": 1797538500,
+      "close": 152.6199951171875
+    },
+    {
+      "timestamp": 1797538800,
+      "close": 153.00999450683594
+    },
+    {
+      "timestamp": 1797539100,
+      "close": 153.0399932861328
+    },
+    {
+      "timestamp": 1797539400,
+      "close": 152.72999572753906
+    },
+    {
+      "timestamp": 1797539700,
+      "close": 152.67999267578125
+    },
+    {
+      "timestamp": 1797540000,
+      "close": 152.25
+    },
+    {
+      "timestamp": 1797540300,
+      "close": 152.32000732421875
+    },
+    {
+      "timestamp": 1797540600,
+      "close": 152.2550048828125
+    },
+    {
+      "timestamp": 1797540900,
+      "close": 152.25999450683594
     }
   ],
   "news": {
-    "title": "BAE Systems awarded quantum sensing research contract from Air Force Research Laboratory",
-    "publisher": "PR Newswire",
-    "publishedAt": "2026-12-17T16:00:00.000Z"
+    "title": "GE CEO delivers reassuring message after troubling engine setback",
+    "publisher": "TheStreet",
+    "publishedAt": "2026-12-17T20:37:00.000Z"
   },
-  "generatedAt": "2026-12-17T16:32:48.509Z"
+  "generatedAt": "2026-12-17T21:12:30.726Z"
 }

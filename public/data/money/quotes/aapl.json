@@ -5,12 +5,12 @@
     "displaySymbol": "$AAPL"
   },
   "name": "APPLE INC.",
-  "price": 328.74,
+  "price": 328.73,
   "previousClose": 326.57,
-  "dayHigh": 329,
+  "dayHigh": 329.9,
   "dayLow": 324.96,
-  "change": 2.170000000000016,
-  "changePercent": 0.6644823468169201,
+  "change": 2.160000000000025,
+  "changePercent": 0.6614202161864302,
   "currency": "USD",
   "exchangeName": "NMS",
   "marketState": "",
@@ -113,17 +113,229 @@
     },
     {
       "timestamp": 1797525000,
-      "close": 328.909912109375
+      "close": 328.7200012207031
     },
     {
-      "timestamp": 1797525152,
-      "close": 328.739990234375
+      "timestamp": 1797525300,
+      "close": 328.4049987792969
+    },
+    {
+      "timestamp": 1797525600,
+      "close": 328.82000732421875
+    },
+    {
+      "timestamp": 1797525900,
+      "close": 328.4150085449219
+    },
+    {
+      "timestamp": 1797526200,
+      "close": 328.75
+    },
+    {
+      "timestamp": 1797526500,
+      "close": 328.9849853515625
+    },
+    {
+      "timestamp": 1797526800,
+      "close": 328.56500244140625
+    },
+    {
+      "timestamp": 1797527100,
+      "close": 328.9599914550781
+    },
+    {
+      "timestamp": 1797527400,
+      "close": 329.1050109863281
+    },
+    {
+      "timestamp": 1797527700,
+      "close": 329.1400146484375
+    },
+    {
+      "timestamp": 1797528000,
+      "close": 329.29998779296875
+    },
+    {
+      "timestamp": 1797528300,
+      "close": 329.2550048828125
+    },
+    {
+      "timestamp": 1797528600,
+      "close": 329.739990234375
+    },
+    {
+      "timestamp": 1797528900,
+      "close": 329.1300048828125
+    },
+    {
+      "timestamp": 1797529200,
+      "close": 329.114990234375
+    },
+    {
+      "timestamp": 1797529500,
+      "close": 329.17010498046875
+    },
+    {
+      "timestamp": 1797529800,
+      "close": 329.2900085449219
+    },
+    {
+      "timestamp": 1797530100,
+      "close": 329.3399963378906
+    },
+    {
+      "timestamp": 1797530400,
+      "close": 329.4700012207031
+    },
+    {
+      "timestamp": 1797530700,
+      "close": 329.6499938964844
+    },
+    {
+      "timestamp": 1797531000,
+      "close": 329.7049865722656
+    },
+    {
+      "timestamp": 1797531300,
+      "close": 329.8299865722656
+    },
+    {
+      "timestamp": 1797531600,
+      "close": 329.6199951171875
+    },
+    {
+      "timestamp": 1797531900,
+      "close": 329.5199890136719
+    },
+    {
+      "timestamp": 1797532200,
+      "close": 329.45001220703125
+    },
+    {
+      "timestamp": 1797532500,
+      "close": 328.8800048828125
+    },
+    {
+      "timestamp": 1797532800,
+      "close": 328.8299865722656
+    },
+    {
+      "timestamp": 1797533100,
+      "close": 328.68499755859375
+    },
+    {
+      "timestamp": 1797533400,
+      "close": 328.94000244140625
+    },
+    {
+      "timestamp": 1797533700,
+      "close": 328.965087890625
+    },
+    {
+      "timestamp": 1797534000,
+      "close": 328.54998779296875
+    },
+    {
+      "timestamp": 1797534300,
+      "close": 328.32000732421875
+    },
+    {
+      "timestamp": 1797534600,
+      "close": 328.4849853515625
+    },
+    {
+      "timestamp": 1797534900,
+      "close": 328.42999267578125
+    },
+    {
+      "timestamp": 1797535200,
+      "close": 328.9800109863281
+    },
+    {
+      "timestamp": 1797535500,
+      "close": 328.7099914550781
+    },
+    {
+      "timestamp": 1797535800,
+      "close": 328.6600036621094
+    },
+    {
+      "timestamp": 1797536100,
+      "close": 328.7049865722656
+    },
+    {
+      "timestamp": 1797536400,
+      "close": 329.0899963378906
+    },
+    {
+      "timestamp": 1797536700,
+      "close": 329.1549987792969
+    },
+    {
+      "timestamp": 1797537000,
+      "close": 329.0299987792969
+    },
+    {
+      "timestamp": 1797537300,
+      "close": 328.8599853515625
+    },
+    {
+      "timestamp": 1797537600,
+      "close": 328.8500061035156
+    },
+    {
+      "timestamp": 1797537900,
+      "close": 328.31500244140625
+    },
+    {
+      "timestamp": 1797538200,
+      "close": 328.1400146484375
+    },
+    {
+      "timestamp": 1797538500,
+      "close": 328.75
+    },
+    {
+      "timestamp": 1797538800,
+      "close": 328.67999267578125
+    },
+    {
+      "timestamp": 1797539100,
+      "close": 328.92999267578125
+    },
+    {
+      "timestamp": 1797539400,
+      "close": 328.9100036621094
+    },
+    {
+      "timestamp": 1797539700,
+      "close": 328.010009765625
+    },
+    {
+      "timestamp": 1797540000,
+      "close": 327.9649963378906
+    },
+    {
+      "timestamp": 1797540300,
+      "close": 328.3349914550781
+    },
+    {
+      "timestamp": 1797540600,
+      "close": 328.1199951171875
+    },
+    {
+      "timestamp": 1797540900,
+      "close": 328.70001220703125
+    },
+    {
+      "timestamp": 1797541200,
+      "close": 328.7300109863281
     }
   ],
   "news": {
-    "title": "Stock market today: Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing",
+    "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
     "publisher": "Yahoo Finance",
-    "publishedAt": "2026-12-17T16:16:28.000Z"
+    "publishedAt": "2026-12-17T21:07:03.000Z"
   },
-  "generatedAt": "2026-12-17T16:32:32.807Z"
+  "generatedAt": "2026-12-17T21:12:12.590Z"
 }
