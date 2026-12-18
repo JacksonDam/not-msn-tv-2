@@ -5,12 +5,12 @@
     "displaySymbol": "$MCO"
   },
   "name": "MOODY'S CORPORATION",
-  "price": 465.91,
+  "price": 465.82,
   "previousClose": 464.01,
   "dayHigh": 470.47,
   "dayLow": 463.74,
-  "change": 1.900000000000034,
-  "changePercent": 0.40947393375143515,
+  "change": 1.8100000000000023,
+  "changePercent": 0.39007780004741327,
   "currency": "USD",
   "exchangeName": "NYQ",
   "marketState": "",
@@ -325,7 +325,11 @@
     },
     {
       "timestamp": 1797540900,
-      "close": 465.9100036621094
+      "close": 466.0199890136719
+    },
+    {
+      "timestamp": 1797541200,
+      "close": 465.82000732421875
     }
   ],
   "news": {
@@ -333,5 +337,5 @@
     "publisher": "24/7 Wall St.",
     "publishedAt": "2026-12-17T13:17:07.000Z"
   },
-  "generatedAt": "2026-12-17T21:14:01.231Z"
+  "generatedAt": "2026-12-18T00:34:09.088Z"
 }
