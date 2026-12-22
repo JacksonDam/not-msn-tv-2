@@ -5,12 +5,12 @@
     "displaySymbol": "$CTAS"
   },
   "name": "CINTAS CORPORATION",
-  "price": 224.63,
+  "price": 224.3,
   "previousClose": 223.06,
   "dayHigh": 227,
-  "dayLow": 224.26,
-  "change": 1.5699999999999932,
-  "changePercent": 0.7038464986998982,
+  "dayLow": 223.36,
+  "change": 1.240000000000009,
+  "changePercent": 0.5559042410113911,
   "currency": "USD",
   "exchangeName": "NMS",
   "marketState": "",
@@ -121,17 +121,221 @@
     },
     {
       "timestamp": 1797957600,
-      "close": 224.64500427246094
+      "close": 224.6300048828125
     },
     {
-      "timestamp": 1797957835,
-      "close": 224.6300048828125
+      "timestamp": 1797957900,
+      "close": 224.5500030517578
+    },
+    {
+      "timestamp": 1797958200,
+      "close": 224.6199951171875
+    },
+    {
+      "timestamp": 1797958500,
+      "close": 224.9199981689453
+    },
+    {
+      "timestamp": 1797958800,
+      "close": 224.9600067138672
+    },
+    {
+      "timestamp": 1797959100,
+      "close": 224.92999267578125
+    },
+    {
+      "timestamp": 1797959400,
+      "close": 224.94000244140625
+    },
+    {
+      "timestamp": 1797959700,
+      "close": 224.60000610351562
+    },
+    {
+      "timestamp": 1797960000,
+      "close": 224.7100067138672
+    },
+    {
+      "timestamp": 1797960300,
+      "close": 224.77000427246094
+    },
+    {
+      "timestamp": 1797960600,
+      "close": 224.58999633789062
+    },
+    {
+      "timestamp": 1797960900,
+      "close": 224.625
+    },
+    {
+      "timestamp": 1797961200,
+      "close": 224.69000244140625
+    },
+    {
+      "timestamp": 1797961500,
+      "close": 224.69500732421875
+    },
+    {
+      "timestamp": 1797961800,
+      "close": 224.7899932861328
+    },
+    {
+      "timestamp": 1797962100,
+      "close": 224.69500732421875
+    },
+    {
+      "timestamp": 1797962400,
+      "close": 224.7100067138672
+    },
+    {
+      "timestamp": 1797962700,
+      "close": 224.77000427246094
+    },
+    {
+      "timestamp": 1797963000,
+      "close": 224.59500122070312
+    },
+    {
+      "timestamp": 1797963300,
+      "close": 224.66000366210938
+    },
+    {
+      "timestamp": 1797963600,
+      "close": 224.5749969482422
+    },
+    {
+      "timestamp": 1797963900,
+      "close": 224.57000732421875
+    },
+    {
+      "timestamp": 1797964200,
+      "close": 224.52999877929688
+    },
+    {
+      "timestamp": 1797964500,
+      "close": 224.4499969482422
+    },
+    {
+      "timestamp": 1797964800,
+      "close": 224.4001007080078
+    },
+    {
+      "timestamp": 1797965100,
+      "close": 224.5449981689453
+    },
+    {
+      "timestamp": 1797965400,
+      "close": 224.52000427246094
+    },
+    {
+      "timestamp": 1797965700,
+      "close": 224.27749633789062
+    },
+    {
+      "timestamp": 1797966000,
+      "close": 224.14999389648438
+    },
+    {
+      "timestamp": 1797966300,
+      "close": 223.94000244140625
+    },
+    {
+      "timestamp": 1797966600,
+      "close": 223.8300018310547
+    },
+    {
+      "timestamp": 1797966900,
+      "close": 223.4199981689453
+    },
+    {
+      "timestamp": 1797967200,
+      "close": 223.6750030517578
+    },
+    {
+      "timestamp": 1797967500,
+      "close": 223.55499267578125
+    },
+    {
+      "timestamp": 1797967800,
+      "close": 223.63499450683594
+    },
+    {
+      "timestamp": 1797968100,
+      "close": 223.58999633789062
+    },
+    {
+      "timestamp": 1797968400,
+      "close": 223.75999450683594
+    },
+    {
+      "timestamp": 1797968700,
+      "close": 223.92999267578125
+    },
+    {
+      "timestamp": 1797969000,
+      "close": 224.03500366210938
+    },
+    {
+      "timestamp": 1797969300,
+      "close": 224.44000244140625
+    },
+    {
+      "timestamp": 1797969600,
+      "close": 224.0800018310547
+    },
+    {
+      "timestamp": 1797969900,
+      "close": 224.17840576171875
+    },
+    {
+      "timestamp": 1797970200,
+      "close": 224.30999755859375
+    },
+    {
+      "timestamp": 1797970500,
+      "close": 224.4149932861328
+    },
+    {
+      "timestamp": 1797970800,
+      "close": 224.3000030517578
+    },
+    {
+      "timestamp": 1797971100,
+      "close": 224.13999938964844
+    },
+    {
+      "timestamp": 1797971400,
+      "close": 224.39999389648438
+    },
+    {
+      "timestamp": 1797971700,
+      "close": 224.41000366210938
+    },
+    {
+      "timestamp": 1797972000,
+      "close": 224.27999877929688
+    },
+    {
+      "timestamp": 1797972300,
+      "close": 224.32000732421875
+    },
+    {
+      "timestamp": 1797972600,
+      "close": 224.5399932861328
+    },
+    {
+      "timestamp": 1797972900,
+      "close": 224.37899780273438
+    },
+    {
+      "timestamp": 1797973200,
+      "close": 224.3000030517578
     }
   ],
   "news": {
-    "title": "RL North America Digital Comps Rise 5%: Can Online Sales Grow?",
-    "publisher": "Zacks",
-    "publishedAt": "2026-12-21T16:33:00.000Z"
+    "title": "Hospital Linen Supply and Management Services Market Forecast to Grow from $11.1 Billion (2025) to $14.6 Billion by 2034, Profiling Cintas, Aramark, STERIS & 9 Other Key Players",
+    "publisher": "GlobeNewswire",
+    "publishedAt": "2026-12-22T17:11:00.000Z"
   },
-  "generatedAt": "2026-12-22T16:45:11.869Z"
+  "generatedAt": "2026-12-22T21:57:38.518Z"
 }
