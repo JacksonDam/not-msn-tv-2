@@ -5,12 +5,12 @@
     "displaySymbol": "$IRM"
   },
   "name": "IRON MOUNTAIN INCORPORATED",
-  "price": 116.08,
+  "price": 115.56,
   "previousClose": 115.06,
   "dayHigh": 116.305,
   "dayLow": 114.51,
-  "change": 1.019999999999996,
-  "changePercent": 0.886494003128799,
+  "change": 0.5,
+  "changePercent": 0.43455588388666777,
   "currency": "USD",
   "exchangeName": "NYQ",
   "marketState": "",
@@ -169,11 +169,15 @@
     },
     {
       "timestamp": 1798134000,
-      "close": 116.02999877929688
+      "close": 116.08000183105469
     },
     {
-      "timestamp": 1798134296,
-      "close": 116.08000183105469
+      "timestamp": 1798134300,
+      "close": 116.09500122070312
+    },
+    {
+      "timestamp": 1798135200,
+      "close": 115.55999755859375
     }
   ],
   "news": {
@@ -181,5 +185,5 @@
     "publisher": "24/7 Wall St.",
     "publishedAt": "2026-12-23T19:47:01.000Z"
   },
-  "generatedAt": "2026-12-24T17:45:15.919Z"
+  "generatedAt": "2026-12-24T22:53:25.603Z"
 }

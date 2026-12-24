@@ -5,12 +5,12 @@
     "displaySymbol": "$BKNG"
   },
   "name": "BOOKING HOLDINGS INC.",
-  "price": 153.05,
+  "price": 153,
   "previousClose": 151.22,
   "dayHigh": 153.91,
   "dayLow": 152.2,
-  "change": 1.8300000000000125,
-  "changePercent": 1.2101573865890838,
+  "change": 1.7800000000000011,
+  "changePercent": 1.1770929771194294,
   "currency": "USD",
   "exchangeName": "NMS",
   "marketState": "",
@@ -169,11 +169,23 @@
     },
     {
       "timestamp": 1798134000,
-      "close": 153.02999877929688
+      "close": 153.01499938964844
     },
     {
-      "timestamp": 1798134236,
+      "timestamp": 1798134300,
+      "close": 153.0800018310547
+    },
+    {
+      "timestamp": 1798134600,
+      "close": 152.8249969482422
+    },
+    {
+      "timestamp": 1798134900,
       "close": 153.0500030517578
+    },
+    {
+      "timestamp": 1798135200,
+      "close": 153
     }
   ],
   "news": {
@@ -181,5 +193,5 @@
     "publisher": "TIKR",
     "publishedAt": "2026-12-24T13:38:29.000Z"
   },
-  "generatedAt": "2026-12-24T17:44:05.928Z"
+  "generatedAt": "2026-12-24T22:52:52.226Z"
 }

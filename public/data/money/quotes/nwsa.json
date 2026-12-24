@@ -5,12 +5,12 @@
     "displaySymbol": "$NWSA"
   },
   "name": "NEWS CORPORATION",
-  "price": 26.9,
+  "price": 26.87,
   "previousClose": 26.66,
-  "dayHigh": 26.9,
+  "dayHigh": 26.905,
   "dayLow": 26.65,
-  "change": 0.23999999999999844,
-  "changePercent": 0.9002250562640602,
+  "change": 0.21000000000000085,
+  "changePercent": 0.787696924231061,
   "currency": "USD",
   "exchangeName": "NMS",
   "marketState": "",
@@ -172,8 +172,20 @@
       "close": 26.8799991607666
     },
     {
-      "timestamp": 1798134330,
-      "close": 26.899999618530273
+      "timestamp": 1798134300,
+      "close": 26.895000457763672
+    },
+    {
+      "timestamp": 1798134600,
+      "close": 26.889999389648438
+    },
+    {
+      "timestamp": 1798134900,
+      "close": 26.8799991607666
+    },
+    {
+      "timestamp": 1798135200,
+      "close": 26.8700008392334
     }
   ],
   "news": {
@@ -181,5 +193,5 @@
     "publisher": "Trefis",
     "publishedAt": "2026-12-23T18:20:04.000Z"
   },
-  "generatedAt": "2026-12-24T17:45:48.024Z"
+  "generatedAt": "2026-12-24T22:53:41.865Z"
 }

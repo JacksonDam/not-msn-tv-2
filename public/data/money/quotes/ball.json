@@ -5,12 +5,12 @@
     "displaySymbol": "$BALL"
   },
   "name": "BALL CORPORATION",
-  "price": 64.8,
+  "price": 64.78,
   "previousClose": 63.98,
   "dayHigh": 64.93,
   "dayLow": 63.9,
-  "change": 0.8200000000000003,
-  "changePercent": 1.2816505157861837,
+  "change": 0.8000000000000043,
+  "changePercent": 1.250390747108478,
   "currency": "USD",
   "exchangeName": "NYQ",
   "marketState": "",
@@ -161,19 +161,23 @@
     },
     {
       "timestamp": 1798133400,
-      "close": 64.86000061035156
+      "close": 64.8499984741211
     },
     {
       "timestamp": 1798133700,
-      "close": 64.77999877929688
+      "close": 64.76000213623047
     },
     {
       "timestamp": 1798134000,
-      "close": 64.78500366210938
+      "close": 64.75
     },
     {
-      "timestamp": 1798134215,
-      "close": 64.80000305175781
+      "timestamp": 1798134300,
+      "close": 64.7699966430664
+    },
+    {
+      "timestamp": 1798135200,
+      "close": 64.77999877929688
     }
   ],
   "news": {
@@ -181,5 +185,5 @@
     "publisher": "Barchart",
     "publishedAt": "2026-12-21T14:04:59.000Z"
   },
-  "generatedAt": "2026-12-24T17:44:03.123Z"
+  "generatedAt": "2026-12-24T22:52:50.828Z"
 }

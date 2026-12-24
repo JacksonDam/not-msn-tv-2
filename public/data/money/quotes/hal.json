@@ -5,12 +5,12 @@
     "displaySymbol": "$HAL"
   },
   "name": "HALLIBURTON COMPANY",
-  "price": 31.04,
+  "price": 31.01,
   "previousClose": 30.51,
   "dayHigh": 31.1,
   "dayLow": 30.48,
-  "change": 0.5299999999999976,
-  "changePercent": 1.7371353654539414,
+  "change": 0.5,
+  "changePercent": 1.6388069485414616,
   "currency": "USD",
   "exchangeName": "NYQ",
   "marketState": "",
@@ -173,7 +173,11 @@
     },
     {
       "timestamp": 1798134300,
-      "close": 31.040000915527344
+      "close": 31.075000762939453
+    },
+    {
+      "timestamp": 1798135200,
+      "close": 30.600000381469727
     }
   ],
   "news": {
@@ -181,5 +185,5 @@
     "publisher": "24/7 Wall St.",
     "publishedAt": "2026-12-24T17:13:25.000Z"
   },
-  "generatedAt": "2026-12-24T17:45:03.262Z"
+  "generatedAt": "2026-12-24T22:53:20.239Z"
 }

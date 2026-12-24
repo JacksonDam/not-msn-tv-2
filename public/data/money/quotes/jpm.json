@@ -5,12 +5,12 @@
     "displaySymbol": "$JPM"
   },
   "name": "JPMORGAN CHASE & CO.",
-  "price": 311.6,
+  "price": 311.5,
   "previousClose": 308.99,
   "dayHigh": 312.15,
   "dayLow": 309.918,
-  "change": 2.6100000000000136,
-  "changePercent": 0.8446875303407921,
+  "change": 2.509999999999991,
+  "changePercent": 0.8123240234311759,
   "currency": "USD",
   "exchangeName": "NYQ",
   "marketState": "",
@@ -169,11 +169,15 @@
     },
     {
       "timestamp": 1798134000,
-      "close": 311.55499267578125
+      "close": 311.5400085449219
     },
     {
-      "timestamp": 1798134319,
-      "close": 311.6000061035156
+      "timestamp": 1798134300,
+      "close": 311.70001220703125
+    },
+    {
+      "timestamp": 1798135200,
+      "close": 310.5
     }
   ],
   "news": {
@@ -181,5 +185,5 @@
     "publisher": "MarketBeat",
     "publishedAt": "2026-12-24T14:55:00.000Z"
   },
-  "generatedAt": "2026-12-24T17:45:20.283Z"
+  "generatedAt": "2026-12-24T22:53:27.544Z"
 }

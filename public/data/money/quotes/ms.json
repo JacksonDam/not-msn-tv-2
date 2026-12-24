@@ -5,12 +5,12 @@
     "displaySymbol": "$MS"
   },
   "name": "MORGAN STANLEY",
-  "price": 168.78,
+  "price": 168.66,
   "previousClose": 167.72,
   "dayHigh": 169.28,
   "dayLow": 167.6,
-  "change": 1.0600000000000023,
-  "changePercent": 0.6320057238254246,
+  "change": 0.9399999999999977,
+  "changePercent": 0.5604579060338647,
   "currency": "USD",
   "exchangeName": "NYQ",
   "marketState": "",
@@ -172,8 +172,12 @@
       "close": 168.7050018310547
     },
     {
-      "timestamp": 1798134336,
+      "timestamp": 1798134300,
       "close": 168.77999877929688
+    },
+    {
+      "timestamp": 1798135200,
+      "close": 168.66000366210938
     }
   ],
   "news": {
@@ -181,5 +185,5 @@
     "publisher": "MT Newswires",
     "publishedAt": "2026-12-24T15:50:42.000Z"
   },
-  "generatedAt": "2026-12-24T17:45:39.878Z"
+  "generatedAt": "2026-12-24T22:53:37.626Z"
 }
