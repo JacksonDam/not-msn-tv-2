@@ -12,31 +12,23 @@
       "current": {
         "tempC": 9,
         "feelsLikeC": 8,
-        "condition": "Clear",
-        "icon": "nightclear"
+        "condition": "Cloudy",
+        "icon": "cloud"
       },
       "forecast": [
-        {
-          "date": "2026-12-26",
-          "day": "Sat",
-          "highC": 14,
-          "lowC": 9,
-          "condition": "Rain",
-          "icon": "cloud"
-        },
         {
           "date": "2026-12-27",
           "day": "Sun",
           "highC": 13,
           "lowC": 7,
-          "condition": "Cloudy",
-          "icon": "cloud"
+          "condition": "Fog",
+          "icon": "fog"
         },
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 12,
-          "lowC": 10,
+          "highC": 15,
+          "lowC": 8,
           "condition": "Rain",
           "icon": "cloud"
         },
@@ -44,7 +36,15 @@
           "date": "2026-12-29",
           "day": "Tue",
           "highC": 14,
-          "lowC": 11,
+          "lowC": 8,
+          "condition": "Rain",
+          "icon": "cloud"
+        },
+        {
+          "date": "2026-12-30",
+          "day": "Wed",
+          "highC": 14,
+          "lowC": 13,
           "condition": "Rain",
           "icon": "cloud"
         }
@@ -58,16 +58,16 @@
       "longitude": -0.1276,
       "displayName": "London, England",
       "current": {
-        "tempC": 6,
-        "feelsLikeC": 4,
-        "condition": "Cloudy",
-        "icon": "cloud"
+        "tempC": 10,
+        "feelsLikeC": 7,
+        "condition": "Partly cloudy",
+        "icon": "cloudysun"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 11,
+          "highC": 12,
           "lowC": 6,
           "condition": "Cloudy",
           "icon": "cloud"
@@ -77,22 +77,22 @@
           "day": "Mon",
           "highC": 11,
           "lowC": 6,
-          "condition": "Partly cloudy",
-          "icon": "cloudysun"
+          "condition": "Drizzle",
+          "icon": "cloud"
         },
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 11,
+          "highC": 12,
           "lowC": 6,
-          "condition": "Drizzle",
+          "condition": "Cloudy",
           "icon": "cloud"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
           "highC": 11,
-          "lowC": 5,
+          "lowC": 6,
           "condition": "Rain",
           "icon": "cloud"
         }
@@ -106,16 +106,16 @@
       "longitude": -77.0369,
       "displayName": "Washington, DC",
       "current": {
-        "tempC": 0,
-        "feelsLikeC": -3,
-        "condition": "Clear",
-        "icon": "nightclear"
+        "tempC": 3,
+        "feelsLikeC": 0,
+        "condition": "Cloudy",
+        "icon": "cloud"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 9,
+          "highC": 8,
           "lowC": -1,
           "condition": "Drizzle",
           "icon": "cloud"
@@ -131,16 +131,16 @@
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 8,
-          "lowC": 4,
-          "condition": "Cloudy",
-          "icon": "cloud"
+          "highC": 9,
+          "lowC": 3,
+          "condition": "Fog",
+          "icon": "fog"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 8,
-          "lowC": 3,
+          "highC": 7,
+          "lowC": 2,
           "condition": "Cloudy",
           "icon": "cloud"
         }
@@ -156,24 +156,24 @@
       "current": {
         "tempC": 0,
         "feelsLikeC": -3,
-        "condition": "Clear",
-        "icon": "nightclear"
+        "condition": "Partly cloudy",
+        "icon": "cloudysun"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 5,
-          "lowC": 0,
+          "highC": 3,
+          "lowC": -2,
           "condition": "Cloudy",
           "icon": "cloud"
         },
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 3,
+          "highC": 4,
           "lowC": 0,
-          "condition": "Snow",
+          "condition": "Cloudy",
           "icon": "cloud"
         },
         {
@@ -188,7 +188,7 @@
           "date": "2026-12-30",
           "day": "Wed",
           "highC": -1,
-          "lowC": -3,
+          "lowC": -4,
           "condition": "Snow",
           "icon": "cloud"
         }
@@ -202,10 +202,10 @@
       "longitude": -99.1332,
       "displayName": "Mexico City, Mexico",
       "current": {
-        "tempC": 12,
-        "feelsLikeC": 11,
+        "tempC": 9,
+        "feelsLikeC": 6,
         "condition": "Clear",
-        "icon": "nightclear"
+        "icon": "sun"
       },
       "forecast": [
         {
@@ -220,22 +220,22 @@
           "date": "2026-12-28",
           "day": "Mon",
           "highC": 22,
-          "lowC": 5,
+          "lowC": 6,
           "condition": "Mostly clear",
           "icon": "suncloud"
         },
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 22,
-          "lowC": 8,
+          "highC": 23,
+          "lowC": 9,
           "condition": "Partly cloudy",
           "icon": "cloudysun"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 22,
+          "highC": 23,
           "lowC": 8,
           "condition": "Clear",
           "icon": "sun"
@@ -250,24 +250,24 @@
       "longitude": -47.8828,
       "displayName": "Brasilia, Brazil",
       "current": {
-        "tempC": 23,
-        "feelsLikeC": 24,
+        "tempC": 30,
+        "feelsLikeC": 33,
         "condition": "Mostly clear",
-        "icon": "nightcloud"
+        "icon": "suncloud"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 33,
-          "lowC": 22,
-          "condition": "Mostly clear",
-          "icon": "suncloud"
+          "highC": 32,
+          "lowC": 20,
+          "condition": "Cloudy",
+          "icon": "cloud"
         },
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 34,
+          "highC": 33,
           "lowC": 21,
           "condition": "Drizzle",
           "icon": "cloud"
@@ -275,8 +275,8 @@
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 33,
-          "lowC": 22,
+          "highC": 32,
+          "lowC": 23,
           "condition": "Drizzle",
           "icon": "cloud"
         },
@@ -284,9 +284,9 @@
           "date": "2026-12-30",
           "day": "Wed",
           "highC": 33,
-          "lowC": 23,
-          "condition": "Partly cloudy",
-          "icon": "cloudysun"
+          "lowC": 22,
+          "condition": "Cloudy",
+          "icon": "cloud"
         }
       ]
     },
@@ -298,16 +298,16 @@
       "longitude": -58.3816,
       "displayName": "Buenos Aires, Argentina",
       "current": {
-        "tempC": 18,
-        "feelsLikeC": 17,
+        "tempC": 24,
+        "feelsLikeC": 25,
         "condition": "Clear",
-        "icon": "nightclear"
+        "icon": "sun"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 26,
+          "highC": 27,
           "lowC": 17,
           "condition": "Clear",
           "icon": "sun"
@@ -317,23 +317,23 @@
           "day": "Mon",
           "highC": 28,
           "lowC": 19,
-          "condition": "Mostly clear",
-          "icon": "suncloud"
+          "condition": "Cloudy",
+          "icon": "cloud"
         },
         {
           "date": "2026-12-29",
           "day": "Tue",
           "highC": 31,
-          "lowC": 22,
-          "condition": "Partly cloudy",
-          "icon": "cloudysun"
+          "lowC": 21,
+          "condition": "Clear",
+          "icon": "sun"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 31,
-          "lowC": 16,
-          "condition": "Drizzle",
+          "highC": 27,
+          "lowC": 18,
+          "condition": "Thunderstorms",
           "icon": "cloud"
         }
       ]
@@ -346,17 +346,17 @@
       "longitude": -70.6693,
       "displayName": "Santiago, Chile",
       "current": {
-        "tempC": 21,
-        "feelsLikeC": 20,
+        "tempC": 28,
+        "feelsLikeC": 29,
         "condition": "Clear",
-        "icon": "nightclear"
+        "icon": "sun"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
           "highC": 33,
-          "lowC": 19,
+          "lowC": 18,
           "condition": "Clear",
           "icon": "sun"
         },
@@ -365,24 +365,24 @@
           "day": "Mon",
           "highC": 33,
           "lowC": 18,
-          "condition": "Clear",
-          "icon": "sun"
+          "condition": "Mostly clear",
+          "icon": "suncloud"
         },
         {
           "date": "2026-12-29",
           "day": "Tue",
           "highC": 32,
-          "lowC": 20,
-          "condition": "Cloudy",
-          "icon": "cloud"
+          "lowC": 19,
+          "condition": "Partly cloudy",
+          "icon": "cloudysun"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 34,
-          "lowC": 18,
-          "condition": "Clear",
-          "icon": "sun"
+          "highC": 35,
+          "lowC": 19,
+          "condition": "Partly cloudy",
+          "icon": "cloudysun"
         }
       ]
     },
@@ -394,10 +394,10 @@
       "longitude": -77.0428,
       "displayName": "Lima, Peru",
       "current": {
-        "tempC": 25,
-        "feelsLikeC": 28,
-        "condition": "Cloudy",
-        "icon": "cloud"
+        "tempC": 28,
+        "feelsLikeC": 32,
+        "condition": "Partly cloudy",
+        "icon": "cloudysun"
       },
       "forecast": [
         {
@@ -411,8 +411,8 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 28,
-          "lowC": 24,
+          "highC": 29,
+          "lowC": 25,
           "condition": "Drizzle",
           "icon": "cloud"
         },
@@ -421,7 +421,7 @@
           "day": "Tue",
           "highC": 28,
           "lowC": 25,
-          "condition": "Drizzle",
+          "condition": "Cloudy",
           "icon": "cloud"
         },
         {
@@ -429,7 +429,7 @@
           "day": "Wed",
           "highC": 29,
           "lowC": 25,
-          "condition": "Cloudy",
+          "condition": "Drizzle",
           "icon": "cloud"
         }
       ]
@@ -442,16 +442,16 @@
       "longitude": -74.0721,
       "displayName": "Bogota, Colombia",
       "current": {
-        "tempC": 12,
-        "feelsLikeC": 13,
-        "condition": "Fog",
-        "icon": "fog"
+        "tempC": 19,
+        "feelsLikeC": 18,
+        "condition": "Partly cloudy",
+        "icon": "cloudysun"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 22,
+          "highC": 23,
           "lowC": 12,
           "condition": "Drizzle",
           "icon": "cloud"
@@ -459,7 +459,7 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 22,
+          "highC": 21,
           "lowC": 14,
           "condition": "Drizzle",
           "icon": "cloud"
@@ -468,7 +468,7 @@
           "date": "2026-12-29",
           "day": "Tue",
           "highC": 21,
-          "lowC": 12,
+          "lowC": 11,
           "condition": "Rain",
           "icon": "cloud"
         },
@@ -477,7 +477,7 @@
           "day": "Wed",
           "highC": 21,
           "lowC": 12,
-          "condition": "Drizzle",
+          "condition": "Thunderstorms",
           "icon": "cloud"
         }
       ]
@@ -490,10 +490,10 @@
       "longitude": -66.9036,
       "displayName": "Caracas, Venezuela",
       "current": {
-        "tempC": 18,
-        "feelsLikeC": 19,
-        "condition": "Fog",
-        "icon": "fog"
+        "tempC": 27,
+        "feelsLikeC": 29,
+        "condition": "Clear",
+        "icon": "sun"
       },
       "forecast": [
         {
@@ -508,24 +508,24 @@
           "date": "2026-12-28",
           "day": "Mon",
           "highC": 28,
-          "lowC": 19,
+          "lowC": 18,
           "condition": "Drizzle",
           "icon": "cloud"
         },
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 29,
-          "lowC": 18,
-          "condition": "Drizzle",
+          "highC": 28,
+          "lowC": 17,
+          "condition": "Rain",
           "icon": "cloud"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
           "highC": 28,
-          "lowC": 16,
-          "condition": "Drizzle",
+          "lowC": 18,
+          "condition": "Rain",
           "icon": "cloud"
         }
       ]
@@ -538,9 +538,9 @@
       "longitude": 2.3522,
       "displayName": "Paris, France",
       "current": {
-        "tempC": 8,
-        "feelsLikeC": 5,
-        "condition": "Rain",
+        "tempC": 11,
+        "feelsLikeC": 9,
+        "condition": "Cloudy",
         "icon": "cloud"
       },
       "forecast": [
@@ -564,15 +564,15 @@
           "date": "2026-12-29",
           "day": "Tue",
           "highC": 10,
-          "lowC": 7,
+          "lowC": 8,
           "condition": "Rain",
           "icon": "cloud"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 9,
-          "lowC": 6,
+          "highC": 10,
+          "lowC": 7,
           "condition": "Rain",
           "icon": "cloud"
         }
@@ -587,9 +587,9 @@
       "displayName": "Berlin, Germany",
       "current": {
         "tempC": 8,
-        "feelsLikeC": 3,
-        "condition": "Cloudy",
-        "icon": "cloud"
+        "feelsLikeC": 4,
+        "condition": "Mostly clear",
+        "icon": "suncloud"
       },
       "forecast": [
         {
@@ -619,7 +619,7 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 7,
+          "highC": 8,
           "lowC": 5,
           "condition": "Rain",
           "icon": "cloud"
@@ -634,17 +634,17 @@
       "longitude": -3.7038,
       "displayName": "Madrid, Spain",
       "current": {
-        "tempC": 0,
-        "feelsLikeC": -3,
-        "condition": "Partly cloudy",
-        "icon": "nightcloud"
+        "tempC": 13,
+        "feelsLikeC": 11,
+        "condition": "Cloudy",
+        "icon": "cloud"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
           "highC": 13,
-          "lowC": 0,
+          "lowC": -1,
           "condition": "Cloudy",
           "icon": "cloud"
         },
@@ -660,7 +660,7 @@
           "date": "2026-12-29",
           "day": "Tue",
           "highC": 14,
-          "lowC": 3,
+          "lowC": 2,
           "condition": "Fog",
           "icon": "fog"
         },
@@ -669,8 +669,8 @@
           "day": "Wed",
           "highC": 11,
           "lowC": 1,
-          "condition": "Fog",
-          "icon": "fog"
+          "condition": "Rain",
+          "icon": "cloud"
         }
       ]
     },
@@ -682,10 +682,10 @@
       "longitude": 12.4964,
       "displayName": "Rome, Italy",
       "current": {
-        "tempC": 2,
-        "feelsLikeC": -1,
-        "condition": "Partly cloudy",
-        "icon": "cloudysun"
+        "tempC": 12,
+        "feelsLikeC": 10,
+        "condition": "Cloudy",
+        "icon": "cloud"
       },
       "forecast": [
         {
@@ -699,7 +699,7 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 13,
+          "highC": 14,
           "lowC": 3,
           "condition": "Cloudy",
           "icon": "cloud"
@@ -716,9 +716,9 @@
           "date": "2026-12-30",
           "day": "Wed",
           "highC": 15,
-          "lowC": 6,
-          "condition": "Rain",
-          "icon": "cloud"
+          "lowC": 4,
+          "condition": "Fog",
+          "icon": "fog"
         }
       ]
     },
@@ -730,16 +730,16 @@
       "longitude": -9.1393,
       "displayName": "Lisbon, Portugal",
       "current": {
-        "tempC": 14,
-        "feelsLikeC": 12,
+        "tempC": 16,
+        "feelsLikeC": 13,
         "condition": "Partly cloudy",
-        "icon": "nightcloud"
+        "icon": "cloudysun"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 16,
+          "highC": 17,
           "lowC": 12,
           "condition": "Cloudy",
           "icon": "cloud"
@@ -749,8 +749,8 @@
           "day": "Mon",
           "highC": 17,
           "lowC": 10,
-          "condition": "Partly cloudy",
-          "icon": "cloudysun"
+          "condition": "Cloudy",
+          "icon": "cloud"
         },
         {
           "date": "2026-12-29",
@@ -763,10 +763,10 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 16,
-          "lowC": 8,
-          "condition": "Fog",
-          "icon": "fog"
+          "highC": 15,
+          "lowC": 9,
+          "condition": "Cloudy",
+          "icon": "cloud"
         }
       ]
     },
@@ -778,8 +778,8 @@
       "longitude": -6.2603,
       "displayName": "Dublin, Ireland",
       "current": {
-        "tempC": 8,
-        "feelsLikeC": 5,
+        "tempC": 12,
+        "feelsLikeC": 8,
         "condition": "Cloudy",
         "icon": "cloud"
       },
@@ -797,7 +797,7 @@
           "day": "Mon",
           "highC": 11,
           "lowC": 8,
-          "condition": "Drizzle",
+          "condition": "Cloudy",
           "icon": "cloud"
         },
         {
@@ -812,8 +812,8 @@
           "date": "2026-12-30",
           "day": "Wed",
           "highC": 7,
-          "lowC": 3,
-          "condition": "Drizzle",
+          "lowC": 4,
+          "condition": "Cloudy",
           "icon": "cloud"
         }
       ]
@@ -826,10 +826,10 @@
       "longitude": 4.9041,
       "displayName": "Amsterdam, Netherlands",
       "current": {
-        "tempC": 8,
-        "feelsLikeC": 3,
-        "condition": "Partly cloudy",
-        "icon": "nightcloud"
+        "tempC": 9,
+        "feelsLikeC": 5,
+        "condition": "Cloudy",
+        "icon": "cloud"
       },
       "forecast": [
         {
@@ -844,14 +844,14 @@
           "date": "2026-12-28",
           "day": "Mon",
           "highC": 11,
-          "lowC": 8,
+          "lowC": 9,
           "condition": "Drizzle",
           "icon": "cloud"
         },
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 10,
+          "highC": 11,
           "lowC": 8,
           "condition": "Drizzle",
           "icon": "cloud"
@@ -874,10 +874,10 @@
       "longitude": 4.3517,
       "displayName": "Brussels, Belgium",
       "current": {
-        "tempC": 6,
-        "feelsLikeC": 2,
-        "condition": "Clear",
-        "icon": "nightclear"
+        "tempC": 9,
+        "feelsLikeC": 5,
+        "condition": "Partly cloudy",
+        "icon": "cloudysun"
       },
       "forecast": [
         {
@@ -892,8 +892,8 @@
           "date": "2026-12-28",
           "day": "Mon",
           "highC": 11,
-          "lowC": 7,
-          "condition": "Rain",
+          "lowC": 6,
+          "condition": "Drizzle",
           "icon": "cloud"
         },
         {
@@ -922,10 +922,10 @@
       "longitude": 16.3738,
       "displayName": "Vienna, Austria",
       "current": {
-        "tempC": 4,
-        "feelsLikeC": 2,
-        "condition": "Fog",
-        "icon": "fog"
+        "tempC": 8,
+        "feelsLikeC": 5,
+        "condition": "Rain",
+        "icon": "cloud"
       },
       "forecast": [
         {
@@ -947,7 +947,7 @@
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 9,
+          "highC": 10,
           "lowC": 6,
           "condition": "Rain",
           "icon": "cloud"
@@ -955,8 +955,8 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 6,
-          "lowC": 3,
+          "highC": 7,
+          "lowC": 2,
           "condition": "Fog",
           "icon": "fog"
         }
@@ -970,7 +970,7 @@
       "longitude": 7.4474,
       "displayName": "Bern, Switzerland",
       "current": {
-        "tempC": 5,
+        "tempC": 6,
         "feelsLikeC": 3,
         "condition": "Rain",
         "icon": "cloud"
@@ -979,7 +979,7 @@
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 6,
+          "highC": 7,
           "lowC": 3,
           "condition": "Rain",
           "icon": "cloud"
@@ -987,7 +987,7 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 8,
+          "highC": 9,
           "lowC": 4,
           "condition": "Rain",
           "icon": "cloud"
@@ -995,16 +995,16 @@
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 8,
-          "lowC": 3,
-          "condition": "Cloudy",
-          "icon": "cloud"
+          "highC": 7,
+          "lowC": 1,
+          "condition": "Fog",
+          "icon": "fog"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 7,
-          "lowC": 1,
+          "highC": 8,
+          "lowC": -1,
           "condition": "Rain",
           "icon": "cloud"
         }
@@ -1018,8 +1018,8 @@
       "longitude": 18.0686,
       "displayName": "Stockholm, Sweden",
       "current": {
-        "tempC": 7,
-        "feelsLikeC": 4,
+        "tempC": 6,
+        "feelsLikeC": 0,
         "condition": "Cloudy",
         "icon": "cloud"
       },
@@ -1045,7 +1045,7 @@
           "day": "Tue",
           "highC": 4,
           "lowC": 0,
-          "condition": "Drizzle",
+          "condition": "Cloudy",
           "icon": "cloud"
         },
         {
@@ -1066,9 +1066,9 @@
       "longitude": 10.7522,
       "displayName": "Oslo, Norway",
       "current": {
-        "tempC": 6,
-        "feelsLikeC": 3,
-        "condition": "Partly cloudy",
+        "tempC": 4,
+        "feelsLikeC": 1,
+        "condition": "Mostly clear",
         "icon": "nightcloud"
       },
       "forecast": [
@@ -1076,14 +1076,14 @@
           "date": "2026-12-27",
           "day": "Sun",
           "highC": 8,
-          "lowC": 2,
+          "lowC": 3,
           "condition": "Rain",
           "icon": "cloud"
         },
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 4,
+          "highC": 5,
           "lowC": 3,
           "condition": "Drizzle",
           "icon": "cloud"
@@ -1091,16 +1091,16 @@
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 3,
-          "lowC": -1,
+          "highC": 4,
+          "lowC": -2,
           "condition": "Cloudy",
           "icon": "cloud"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 1,
-          "lowC": -2,
+          "highC": 0,
+          "lowC": -5,
           "condition": "Snow",
           "icon": "cloud"
         }
@@ -1115,9 +1115,9 @@
       "displayName": "Copenhagen, Denmark",
       "current": {
         "tempC": 7,
-        "feelsLikeC": 1,
-        "condition": "Drizzle",
-        "icon": "cloud"
+        "feelsLikeC": 2,
+        "condition": "Partly cloudy",
+        "icon": "cloudysun"
       },
       "forecast": [
         {
@@ -1147,9 +1147,9 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 8,
-          "lowC": 5,
-          "condition": "Drizzle",
+          "highC": 7,
+          "lowC": 4,
+          "condition": "Rain",
           "icon": "cloud"
         }
       ]
@@ -1162,9 +1162,9 @@
       "longitude": 24.9384,
       "displayName": "Helsinki, Finland",
       "current": {
-        "tempC": 6,
-        "feelsLikeC": -1,
-        "condition": "Cloudy",
+        "tempC": 4,
+        "feelsLikeC": -4,
+        "condition": "Drizzle",
         "icon": "cloud"
       },
       "forecast": [
@@ -1189,14 +1189,14 @@
           "day": "Tue",
           "highC": 5,
           "lowC": 1,
-          "condition": "Snow",
+          "condition": "Drizzle",
           "icon": "cloud"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 5,
-          "lowC": 0,
+          "highC": 4,
+          "lowC": 1,
           "condition": "Drizzle",
           "icon": "cloud"
         }
@@ -1210,10 +1210,10 @@
       "longitude": -21.9426,
       "displayName": "Reykjavik, Iceland",
       "current": {
-        "tempC": 2,
-        "feelsLikeC": -5,
-        "condition": "Drizzle",
-        "icon": "cloud"
+        "tempC": 5,
+        "feelsLikeC": -2,
+        "condition": "Mostly clear",
+        "icon": "suncloud"
       },
       "forecast": [
         {
@@ -1227,7 +1227,7 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 4,
+          "highC": 5,
           "lowC": 1,
           "condition": "Snow",
           "icon": "cloud"
@@ -1236,7 +1236,7 @@
           "date": "2026-12-29",
           "day": "Tue",
           "highC": 3,
-          "lowC": -7,
+          "lowC": -10,
           "condition": "Snow",
           "icon": "cloud"
         },
@@ -1244,7 +1244,7 @@
           "date": "2026-12-30",
           "day": "Wed",
           "highC": 0,
-          "lowC": -5,
+          "lowC": -6,
           "condition": "Fog",
           "icon": "fog"
         }
@@ -1258,16 +1258,16 @@
       "longitude": 21.0122,
       "displayName": "Warsaw, Poland",
       "current": {
-        "tempC": 1,
-        "feelsLikeC": -4,
-        "condition": "Cloudy",
+        "tempC": 3,
+        "feelsLikeC": 0,
+        "condition": "Drizzle",
         "icon": "cloud"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 4,
+          "highC": 5,
           "lowC": 1,
           "condition": "Drizzle",
           "icon": "cloud"
@@ -1291,8 +1291,8 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 6,
-          "lowC": 4,
+          "highC": 7,
+          "lowC": 5,
           "condition": "Drizzle",
           "icon": "cloud"
         }
@@ -1306,16 +1306,16 @@
       "longitude": 14.4378,
       "displayName": "Prague, Czechia",
       "current": {
-        "tempC": 7,
+        "tempC": 8,
         "feelsLikeC": 5,
-        "condition": "Cloudy",
-        "icon": "cloud"
+        "condition": "Partly cloudy",
+        "icon": "cloudysun"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 8,
+          "highC": 9,
           "lowC": 4,
           "condition": "Rain",
           "icon": "cloud"
@@ -1324,22 +1324,22 @@
           "date": "2026-12-28",
           "day": "Mon",
           "highC": 9,
-          "lowC": 3,
+          "lowC": 4,
           "condition": "Rain",
           "icon": "cloud"
         },
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 7,
-          "lowC": 4,
+          "highC": 8,
+          "lowC": 5,
           "condition": "Rain",
           "icon": "cloud"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 6,
+          "highC": 7,
           "lowC": 4,
           "condition": "Cloudy",
           "icon": "cloud"
@@ -1354,10 +1354,10 @@
       "longitude": 19.0402,
       "displayName": "Budapest, Hungary",
       "current": {
-        "tempC": 1,
-        "feelsLikeC": -2,
-        "condition": "Fog",
-        "icon": "fog"
+        "tempC": 3,
+        "feelsLikeC": 1,
+        "condition": "Cloudy",
+        "icon": "cloud"
       },
       "forecast": [
         {
@@ -1371,7 +1371,7 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 8,
+          "highC": 7,
           "lowC": 3,
           "condition": "Drizzle",
           "icon": "cloud"
@@ -1380,8 +1380,8 @@
           "date": "2026-12-29",
           "day": "Tue",
           "highC": 9,
-          "lowC": 4,
-          "condition": "Cloudy",
+          "lowC": 5,
+          "condition": "Drizzle",
           "icon": "cloud"
         },
         {
@@ -1402,10 +1402,10 @@
       "longitude": 23.7275,
       "displayName": "Athens, Greece",
       "current": {
-        "tempC": 10,
-        "feelsLikeC": 6,
-        "condition": "Cloudy",
-        "icon": "cloud"
+        "tempC": 11,
+        "feelsLikeC": 8,
+        "condition": "Clear",
+        "icon": "sun"
       },
       "forecast": [
         {
@@ -1419,7 +1419,7 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 13,
+          "highC": 12,
           "lowC": 4,
           "condition": "Cloudy",
           "icon": "cloud"
@@ -1429,16 +1429,16 @@
           "day": "Tue",
           "highC": 15,
           "lowC": 5,
-          "condition": "Cloudy",
-          "icon": "cloud"
+          "condition": "Partly cloudy",
+          "icon": "cloudysun"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
           "highC": 14,
-          "lowC": 4,
-          "condition": "Partly cloudy",
-          "icon": "cloudysun"
+          "lowC": 5,
+          "condition": "Clear",
+          "icon": "sun"
         }
       ]
     },
@@ -1450,9 +1450,9 @@
       "longitude": 32.8597,
       "displayName": "Ankara, Turkey",
       "current": {
-        "tempC": 7,
-        "feelsLikeC": 4,
-        "condition": "Cloudy",
+        "tempC": 8,
+        "feelsLikeC": 6,
+        "condition": "Rain",
         "icon": "cloud"
       },
       "forecast": [
@@ -1467,8 +1467,8 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 8,
-          "lowC": 5,
+          "highC": 7,
+          "lowC": 4,
           "condition": "Rain",
           "icon": "cloud"
         },
@@ -1498,10 +1498,10 @@
       "longitude": 37.6173,
       "displayName": "Moscow, Russia",
       "current": {
-        "tempC": -1,
-        "feelsLikeC": -4,
-        "condition": "Fog",
-        "icon": "fog"
+        "tempC": -2,
+        "feelsLikeC": -5,
+        "condition": "Cloudy",
+        "icon": "cloud"
       },
       "forecast": [
         {
@@ -1531,7 +1531,7 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 1,
+          "highC": 0,
           "lowC": 0,
           "condition": "Snow",
           "icon": "cloud"
@@ -1548,8 +1548,8 @@
       "current": {
         "tempC": -1,
         "feelsLikeC": -4,
-        "condition": "Cloudy",
-        "icon": "cloud"
+        "condition": "Fog",
+        "icon": "fog"
       },
       "forecast": [
         {
@@ -1563,7 +1563,7 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 2,
+          "highC": 1,
           "lowC": 0,
           "condition": "Snow",
           "icon": "cloud"
@@ -1573,15 +1573,15 @@
           "day": "Tue",
           "highC": 3,
           "lowC": 0,
-          "condition": "Rain",
+          "condition": "Snow",
           "icon": "cloud"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 3,
-          "lowC": 1,
-          "condition": "Rain",
+          "highC": 4,
+          "lowC": 2,
+          "condition": "Cloudy",
           "icon": "cloud"
         }
       ]
@@ -1594,8 +1594,8 @@
       "longitude": 31.2357,
       "displayName": "Cairo, Egypt",
       "current": {
-        "tempC": 13,
-        "feelsLikeC": 10,
+        "tempC": 18,
+        "feelsLikeC": 15,
         "condition": "Clear",
         "icon": "sun"
       },
@@ -1612,15 +1612,15 @@
           "date": "2026-12-28",
           "day": "Mon",
           "highC": 19,
-          "lowC": 10,
-          "condition": "Partly cloudy",
-          "icon": "cloudysun"
+          "lowC": 9,
+          "condition": "Cloudy",
+          "icon": "cloud"
         },
         {
           "date": "2026-12-29",
           "day": "Tue",
           "highC": 19,
-          "lowC": 10,
+          "lowC": 9,
           "condition": "Cloudy",
           "icon": "cloud"
         },
@@ -1642,8 +1642,8 @@
       "longitude": 28.2293,
       "displayName": "Pretoria, South Africa",
       "current": {
-        "tempC": 25,
-        "feelsLikeC": 26,
+        "tempC": 32,
+        "feelsLikeC": 31,
         "condition": "Cloudy",
         "icon": "cloud"
       },
@@ -1651,8 +1651,8 @@
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 31,
-          "lowC": 20,
+          "highC": 32,
+          "lowC": 18,
           "condition": "Drizzle",
           "icon": "cloud"
         },
@@ -1660,8 +1660,8 @@
           "date": "2026-12-28",
           "day": "Mon",
           "highC": 32,
-          "lowC": 19,
-          "condition": "Rain",
+          "lowC": 20,
+          "condition": "Thunderstorms",
           "icon": "cloud"
         },
         {
@@ -1691,7 +1691,7 @@
       "displayName": "Nairobi, Kenya",
       "current": {
         "tempC": 21,
-        "feelsLikeC": 22,
+        "feelsLikeC": 21,
         "condition": "Drizzle",
         "icon": "cloud"
       },
@@ -1699,7 +1699,7 @@
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 26,
+          "highC": 25,
           "lowC": 16,
           "condition": "Drizzle",
           "icon": "cloud"
@@ -1716,7 +1716,7 @@
           "date": "2026-12-29",
           "day": "Tue",
           "highC": 25,
-          "lowC": 14,
+          "lowC": 15,
           "condition": "Drizzle",
           "icon": "cloud"
         },
@@ -1738,10 +1738,10 @@
       "longitude": 38.7578,
       "displayName": "Addis Ababa, Ethiopia",
       "current": {
-        "tempC": 20,
-        "feelsLikeC": 18,
-        "condition": "Partly cloudy",
-        "icon": "cloudysun"
+        "tempC": 23,
+        "feelsLikeC": 19,
+        "condition": "Clear",
+        "icon": "sun"
       },
       "forecast": [
         {
@@ -1755,7 +1755,7 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 26,
+          "highC": 25,
           "lowC": 13,
           "condition": "Cloudy",
           "icon": "cloud"
@@ -1763,7 +1763,7 @@
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 25,
+          "highC": 26,
           "lowC": 13,
           "condition": "Cloudy",
           "icon": "cloud"
@@ -1786,8 +1786,8 @@
       "longitude": 7.3986,
       "displayName": "Abuja, Nigeria",
       "current": {
-        "tempC": 25,
-        "feelsLikeC": 23,
+        "tempC": 35,
+        "feelsLikeC": 33,
         "condition": "Clear",
         "icon": "sun"
       },
@@ -1797,13 +1797,13 @@
           "day": "Sun",
           "highC": 35,
           "lowC": 23,
-          "condition": "Mostly clear",
-          "icon": "suncloud"
+          "condition": "Partly cloudy",
+          "icon": "cloudysun"
         },
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 33,
+          "highC": 32,
           "lowC": 23,
           "condition": "Cloudy",
           "icon": "cloud"
@@ -1811,18 +1811,18 @@
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 35,
-          "lowC": 25,
-          "condition": "Cloudy",
-          "icon": "cloud"
+          "highC": 36,
+          "lowC": 24,
+          "condition": "Partly cloudy",
+          "icon": "cloudysun"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
           "highC": 37,
           "lowC": 25,
-          "condition": "Clear",
-          "icon": "sun"
+          "condition": "Partly cloudy",
+          "icon": "cloudysun"
         }
       ]
     },
@@ -1834,17 +1834,17 @@
       "longitude": -0.187,
       "displayName": "Accra, Ghana",
       "current": {
-        "tempC": 28,
-        "feelsLikeC": 33,
-        "condition": "Clear",
-        "icon": "sun"
+        "tempC": 30,
+        "feelsLikeC": 34,
+        "condition": "Drizzle",
+        "icon": "cloud"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 32,
-          "lowC": 27,
+          "highC": 31,
+          "lowC": 26,
           "condition": "Drizzle",
           "icon": "cloud"
         },
@@ -1859,16 +1859,16 @@
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 32,
+          "highC": 31,
           "lowC": 26,
-          "condition": "Thunderstorms",
+          "condition": "Drizzle",
           "icon": "cloud"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 32,
-          "lowC": 26,
+          "highC": 33,
+          "lowC": 25,
           "condition": "Drizzle",
           "icon": "cloud"
         }
@@ -1882,10 +1882,10 @@
       "longitude": -6.8416,
       "displayName": "Rabat, Morocco",
       "current": {
-        "tempC": 8,
-        "feelsLikeC": 7,
-        "condition": "Fog",
-        "icon": "fog"
+        "tempC": 18,
+        "feelsLikeC": 17,
+        "condition": "Clear",
+        "icon": "sun"
       },
       "forecast": [
         {
@@ -1899,7 +1899,7 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 17,
+          "highC": 18,
           "lowC": 10,
           "condition": "Fog",
           "icon": "fog"
@@ -1915,10 +1915,10 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 18,
-          "lowC": 9,
-          "condition": "Cloudy",
-          "icon": "cloud"
+          "highC": 19,
+          "lowC": 8,
+          "condition": "Fog",
+          "icon": "fog"
         }
       ]
     },
@@ -1930,17 +1930,17 @@
       "longitude": 46.6753,
       "displayName": "Riyadh, Saudi Arabia",
       "current": {
-        "tempC": 16,
-        "feelsLikeC": 11,
-        "condition": "Cloudy",
-        "icon": "cloud"
+        "tempC": 19,
+        "feelsLikeC": 16,
+        "condition": "Partly cloudy",
+        "icon": "nightcloud"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
           "highC": 21,
-          "lowC": 10,
+          "lowC": 11,
           "condition": "Cloudy",
           "icon": "cloud"
         },
@@ -1948,7 +1948,7 @@
           "date": "2026-12-28",
           "day": "Mon",
           "highC": 23,
-          "lowC": 11,
+          "lowC": 12,
           "condition": "Cloudy",
           "icon": "cloud"
         },
@@ -1963,8 +1963,8 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 22,
-          "lowC": 14,
+          "highC": 23,
+          "lowC": 15,
           "condition": "Cloudy",
           "icon": "cloud"
         }
@@ -1978,8 +1978,8 @@
       "longitude": 35.2137,
       "displayName": "Jerusalem, Israel",
       "current": {
-        "tempC": 13,
-        "feelsLikeC": 12,
+        "tempC": 14,
+        "feelsLikeC": 11,
         "condition": "Mostly clear",
         "icon": "suncloud"
       },
@@ -1987,7 +1987,7 @@
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 16,
+          "highC": 17,
           "lowC": 9,
           "condition": "Partly cloudy",
           "icon": "cloudysun"
@@ -2012,7 +2012,7 @@
           "date": "2026-12-30",
           "day": "Wed",
           "highC": 13,
-          "lowC": 8,
+          "lowC": 7,
           "condition": "Cloudy",
           "icon": "cloud"
         }
@@ -2027,9 +2027,9 @@
       "displayName": "Dubai, United Arab Emirates",
       "current": {
         "tempC": 21,
-        "feelsLikeC": 18,
+        "feelsLikeC": 19,
         "condition": "Clear",
-        "icon": "sun"
+        "icon": "nightclear"
       },
       "forecast": [
         {
@@ -2043,7 +2043,7 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 24,
+          "highC": 25,
           "lowC": 16,
           "condition": "Clear",
           "icon": "sun"
@@ -2059,8 +2059,8 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 25,
-          "lowC": 18,
+          "highC": 24,
+          "lowC": 17,
           "condition": "Clear",
           "icon": "sun"
         }
@@ -2074,10 +2074,10 @@
       "longitude": 77.209,
       "displayName": "New Delhi, India",
       "current": {
-        "tempC": 22,
-        "feelsLikeC": 23,
-        "condition": "Mostly clear",
-        "icon": "suncloud"
+        "tempC": 18,
+        "feelsLikeC": 20,
+        "condition": "Drizzle",
+        "icon": "cloud"
       },
       "forecast": [
         {
@@ -2092,7 +2092,7 @@
           "date": "2026-12-28",
           "day": "Mon",
           "highC": 20,
-          "lowC": 14,
+          "lowC": 13,
           "condition": "Thunderstorms",
           "icon": "cloud"
         },
@@ -2122,10 +2122,10 @@
       "longitude": 73.0479,
       "displayName": "Islamabad, Pakistan",
       "current": {
-        "tempC": 13,
-        "feelsLikeC": 12,
-        "condition": "Drizzle",
-        "icon": "cloud"
+        "tempC": 8,
+        "feelsLikeC": 5,
+        "condition": "Mostly clear",
+        "icon": "nightcloud"
       },
       "forecast": [
         {
@@ -2133,7 +2133,7 @@
           "day": "Sun",
           "highC": 14,
           "lowC": 7,
-          "condition": "Rain",
+          "condition": "Drizzle",
           "icon": "cloud"
         },
         {
@@ -2155,7 +2155,7 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 14,
+          "highC": 15,
           "lowC": 4,
           "condition": "Cloudy",
           "icon": "cloud"
@@ -2170,8 +2170,8 @@
       "longitude": 90.4125,
       "displayName": "Dhaka, Bangladesh",
       "current": {
-        "tempC": 25,
-        "feelsLikeC": 28,
+        "tempC": 21,
+        "feelsLikeC": 23,
         "condition": "Cloudy",
         "icon": "cloud"
       },
@@ -2195,7 +2195,7 @@
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 27,
+          "highC": 26,
           "lowC": 17,
           "condition": "Cloudy",
           "icon": "cloud"
@@ -2218,16 +2218,16 @@
       "longitude": 116.4074,
       "displayName": "Beijing, China",
       "current": {
-        "tempC": 0,
-        "feelsLikeC": -5,
+        "tempC": -5,
+        "feelsLikeC": -9,
         "condition": "Clear",
-        "icon": "sun"
+        "icon": "nightclear"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 0,
+          "highC": 1,
           "lowC": -11,
           "condition": "Mostly clear",
           "icon": "suncloud"
@@ -2235,8 +2235,8 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 1,
-          "lowC": -5,
+          "highC": 2,
+          "lowC": -6,
           "condition": "Mostly clear",
           "icon": "suncloud"
         },
@@ -2245,14 +2245,14 @@
           "day": "Tue",
           "highC": 2,
           "lowC": -8,
-          "condition": "Partly cloudy",
-          "icon": "cloudysun"
+          "condition": "Cloudy",
+          "icon": "cloud"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 1,
-          "lowC": -6,
+          "highC": 2,
+          "lowC": -5,
           "condition": "Cloudy",
           "icon": "cloud"
         }
@@ -2266,10 +2266,10 @@
       "longitude": 139.6503,
       "displayName": "Tokyo, Japan",
       "current": {
-        "tempC": 7,
-        "feelsLikeC": 4,
+        "tempC": 2,
+        "feelsLikeC": -1,
         "condition": "Clear",
-        "icon": "sun"
+        "icon": "nightclear"
       },
       "forecast": [
         {
@@ -2284,7 +2284,7 @@
           "date": "2026-12-28",
           "day": "Mon",
           "highC": 10,
-          "lowC": 0,
+          "lowC": -1,
           "condition": "Clear",
           "icon": "sun"
         },
@@ -2314,8 +2314,8 @@
       "longitude": 126.978,
       "displayName": "Seoul, South Korea",
       "current": {
-        "tempC": -3,
-        "feelsLikeC": -8,
+        "tempC": -2,
+        "feelsLikeC": -5,
         "condition": "Cloudy",
         "icon": "cloud"
       },
@@ -2323,7 +2323,7 @@
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 0,
+          "highC": -1,
           "lowC": -12,
           "condition": "Snow",
           "icon": "cloud"
@@ -2331,7 +2331,7 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 3,
+          "highC": 2,
           "lowC": -3,
           "condition": "Snow",
           "icon": "cloud"
@@ -2347,7 +2347,7 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 4,
+          "highC": 3,
           "lowC": -3,
           "condition": "Cloudy",
           "icon": "cloud"
@@ -2362,10 +2362,10 @@
       "longitude": 100.5018,
       "displayName": "Bangkok, Thailand",
       "current": {
-        "tempC": 29,
-        "feelsLikeC": 30,
+        "tempC": 25,
+        "feelsLikeC": 26,
         "condition": "Clear",
-        "icon": "sun"
+        "icon": "nightclear"
       },
       "forecast": [
         {
@@ -2387,8 +2387,8 @@
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 30,
-          "lowC": 18,
+          "highC": 31,
+          "lowC": 19,
           "condition": "Cloudy",
           "icon": "cloud"
         },
@@ -2410,16 +2410,16 @@
       "longitude": 105.8342,
       "displayName": "Hanoi, Vietnam",
       "current": {
-        "tempC": 16,
-        "feelsLikeC": 14,
-        "condition": "Mostly clear",
-        "icon": "suncloud"
+        "tempC": 13,
+        "feelsLikeC": 11,
+        "condition": "Clear",
+        "icon": "nightclear"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 16,
+          "highC": 17,
           "lowC": 9,
           "condition": "Mostly clear",
           "icon": "suncloud"
@@ -2428,9 +2428,9 @@
           "date": "2026-12-28",
           "day": "Mon",
           "highC": 19,
-          "lowC": 8,
-          "condition": "Clear",
-          "icon": "sun"
+          "lowC": 9,
+          "condition": "Partly cloudy",
+          "icon": "cloudysun"
         },
         {
           "date": "2026-12-29",
@@ -2443,10 +2443,10 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 24,
-          "lowC": 15,
-          "condition": "Cloudy",
-          "icon": "cloud"
+          "highC": 23,
+          "lowC": 14,
+          "condition": "Fog",
+          "icon": "fog"
         }
       ]
     },
@@ -2458,8 +2458,8 @@
       "longitude": 106.8456,
       "displayName": "Jakarta, Indonesia",
       "current": {
-        "tempC": 28,
-        "feelsLikeC": 33,
+        "tempC": 27,
+        "feelsLikeC": 32,
         "condition": "Drizzle",
         "icon": "cloud"
       },
@@ -2467,55 +2467,7 @@
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 30,
-          "lowC": 25,
-          "condition": "Thunderstorms",
-          "icon": "cloud"
-        },
-        {
-          "date": "2026-12-28",
-          "day": "Mon",
-          "highC": 30,
-          "lowC": 25,
-          "condition": "Thunderstorms",
-          "icon": "cloud"
-        },
-        {
-          "date": "2026-12-29",
-          "day": "Tue",
-          "highC": 32,
-          "lowC": 25,
-          "condition": "Drizzle",
-          "icon": "cloud"
-        },
-        {
-          "date": "2026-12-30",
-          "day": "Wed",
           "highC": 31,
-          "lowC": 25,
-          "condition": "Drizzle",
-          "icon": "cloud"
-        }
-      ]
-    },
-    {
-      "id": "manila",
-      "name": "Manila",
-      "country": "Philippines",
-      "latitude": 14.5995,
-      "longitude": 120.9842,
-      "displayName": "Manila, Philippines",
-      "current": {
-        "tempC": 29,
-        "feelsLikeC": 31,
-        "condition": "Partly cloudy",
-        "icon": "cloudysun"
-      },
-      "forecast": [
-        {
-          "date": "2026-12-27",
-          "day": "Sun",
-          "highC": 30,
           "lowC": 26,
           "condition": "Drizzle",
           "icon": "cloud"
@@ -2532,6 +2484,54 @@
           "date": "2026-12-29",
           "day": "Tue",
           "highC": 32,
+          "lowC": 25,
+          "condition": "Thunderstorms",
+          "icon": "cloud"
+        },
+        {
+          "date": "2026-12-30",
+          "day": "Wed",
+          "highC": 31,
+          "lowC": 25,
+          "condition": "Rain",
+          "icon": "cloud"
+        }
+      ]
+    },
+    {
+      "id": "manila",
+      "name": "Manila",
+      "country": "Philippines",
+      "latitude": 14.5995,
+      "longitude": 120.9842,
+      "displayName": "Manila, Philippines",
+      "current": {
+        "tempC": 26,
+        "feelsLikeC": 30,
+        "condition": "Mostly clear",
+        "icon": "nightcloud"
+      },
+      "forecast": [
+        {
+          "date": "2026-12-27",
+          "day": "Sun",
+          "highC": 29,
+          "lowC": 25,
+          "condition": "Drizzle",
+          "icon": "cloud"
+        },
+        {
+          "date": "2026-12-28",
+          "day": "Mon",
+          "highC": 30,
+          "lowC": 25,
+          "condition": "Drizzle",
+          "icon": "cloud"
+        },
+        {
+          "date": "2026-12-29",
+          "day": "Tue",
+          "highC": 33,
           "lowC": 25,
           "condition": "Drizzle",
           "icon": "cloud"
@@ -2554,9 +2554,9 @@
       "longitude": 101.6869,
       "displayName": "Kuala Lumpur, Malaysia",
       "current": {
-        "tempC": 27,
-        "feelsLikeC": 33,
-        "condition": "Drizzle",
+        "tempC": 25,
+        "feelsLikeC": 31,
+        "condition": "Cloudy",
         "icon": "cloud"
       },
       "forecast": [
@@ -2564,14 +2564,14 @@
           "date": "2026-12-27",
           "day": "Sun",
           "highC": 28,
-          "lowC": 25,
+          "lowC": 24,
           "condition": "Rain",
           "icon": "cloud"
         },
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 31,
+          "highC": 32,
           "lowC": 24,
           "condition": "Rain",
           "icon": "cloud"
@@ -2579,7 +2579,7 @@
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 30,
+          "highC": 31,
           "lowC": 25,
           "condition": "Rain",
           "icon": "cloud"
@@ -2588,8 +2588,8 @@
           "date": "2026-12-30",
           "day": "Wed",
           "highC": 31,
-          "lowC": 24,
-          "condition": "Drizzle",
+          "lowC": 25,
+          "condition": "Rain",
           "icon": "cloud"
         }
       ]
@@ -2602,16 +2602,16 @@
       "longitude": 103.8198,
       "displayName": "Singapore, Singapore",
       "current": {
-        "tempC": 26,
-        "feelsLikeC": 32,
-        "condition": "Rain",
+        "tempC": 24,
+        "feelsLikeC": 29,
+        "condition": "Drizzle",
         "icon": "cloud"
       },
       "forecast": [
         {
           "date": "2026-12-27",
           "day": "Sun",
-          "highC": 28,
+          "highC": 26,
           "lowC": 24,
           "condition": "Rain",
           "icon": "cloud"
@@ -2619,7 +2619,7 @@
         {
           "date": "2026-12-28",
           "day": "Mon",
-          "highC": 28,
+          "highC": 30,
           "lowC": 23,
           "condition": "Rain",
           "icon": "cloud"
@@ -2627,17 +2627,17 @@
         {
           "date": "2026-12-29",
           "day": "Tue",
-          "highC": 32,
-          "lowC": 23,
+          "highC": 30,
+          "lowC": 24,
           "condition": "Rain",
           "icon": "cloud"
         },
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 29,
+          "highC": 31,
           "lowC": 24,
-          "condition": "Rain",
+          "condition": "Thunderstorms",
           "icon": "cloud"
         }
       ]
@@ -2650,27 +2650,19 @@
       "longitude": 149.13,
       "displayName": "Canberra, Australia",
       "current": {
-        "tempC": 24,
-        "feelsLikeC": 22,
-        "condition": "Drizzle",
-        "icon": "cloud"
+        "tempC": 16,
+        "feelsLikeC": 17,
+        "condition": "Clear",
+        "icon": "nightclear"
       },
       "forecast": [
-        {
-          "date": "2026-12-27",
-          "day": "Sun",
-          "highC": 24,
-          "lowC": 13,
-          "condition": "Drizzle",
-          "icon": "cloud"
-        },
         {
           "date": "2026-12-28",
           "day": "Mon",
           "highC": 29,
           "lowC": 13,
-          "condition": "Drizzle",
-          "icon": "cloud"
+          "condition": "Mostly clear",
+          "icon": "suncloud"
         },
         {
           "date": "2026-12-29",
@@ -2683,10 +2675,18 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 30,
+          "highC": 29,
           "lowC": 16,
-          "condition": "Partly cloudy",
-          "icon": "cloudysun"
+          "condition": "Drizzle",
+          "icon": "cloud"
+        },
+        {
+          "date": "2026-12-31",
+          "day": "Thu",
+          "highC": 25,
+          "lowC": 13,
+          "condition": "Drizzle",
+          "icon": "cloud"
         }
       ]
     },
@@ -2698,20 +2698,12 @@
       "longitude": 174.7762,
       "displayName": "Wellington, New Zealand",
       "current": {
-        "tempC": 19,
-        "feelsLikeC": 16,
+        "tempC": 16,
+        "feelsLikeC": 13,
         "condition": "Clear",
-        "icon": "sun"
+        "icon": "nightclear"
       },
       "forecast": [
-        {
-          "date": "2026-12-27",
-          "day": "Sun",
-          "highC": 21,
-          "lowC": 13,
-          "condition": "Fog",
-          "icon": "fog"
-        },
         {
           "date": "2026-12-28",
           "day": "Mon",
@@ -2731,13 +2723,21 @@
         {
           "date": "2026-12-30",
           "day": "Wed",
-          "highC": 23,
+          "highC": 20,
           "lowC": 15,
-          "condition": "Fog",
-          "icon": "fog"
+          "condition": "Drizzle",
+          "icon": "cloud"
+        },
+        {
+          "date": "2026-12-31",
+          "day": "Thu",
+          "highC": 21,
+          "lowC": 17,
+          "condition": "Cloudy",
+          "icon": "cloud"
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-27T07:12:48.854Z"
+  "generatedAt": "2026-12-27T14:33:58.346Z"
 }
