@@ -5,337 +5,193 @@
     "displaySymbol": "$INDU"
   },
   "name": "DOW JONES INDUSTRIAL AVERAGE",
-  "price": 50481.92,
-  "previousClose": 50539.15,
-  "dayHigh": 50549.64,
-  "dayLow": 50309.73,
-  "change": -57.2300000000032,
-  "changePercent": -0.11323894446187402,
+  "price": 50419.26,
+  "previousClose": 50481.92,
+  "dayHigh": 50584.99,
+  "dayLow": 50387.31,
+  "change": -62.65999999999622,
+  "changePercent": -0.12412364664417722,
   "currency": "USD",
   "exchangeName": "DJI",
   "marketState": "",
   "series": [
     {
-      "timestamp": 1798468200,
+      "timestamp": 1798554600,
+      "close": 50489.6484375
+    },
+    {
+      "timestamp": 1798554900,
+      "close": 50493.6796875
+    },
+    {
+      "timestamp": 1798555200,
+      "close": 50538.0390625
+    },
+    {
+      "timestamp": 1798555500,
+      "close": 50515.44921875
+    },
+    {
+      "timestamp": 1798555800,
+      "close": 50534.9609375
+    },
+    {
+      "timestamp": 1798556100,
+      "close": 50564.75
+    },
+    {
+      "timestamp": 1798556400,
+      "close": 50551.1015625
+    },
+    {
+      "timestamp": 1798556700,
+      "close": 50523.87890625
+    },
+    {
+      "timestamp": 1798557000,
+      "close": 50455.30078125
+    },
+    {
+      "timestamp": 1798557300,
+      "close": 50421.1796875
+    },
+    {
+      "timestamp": 1798557600,
+      "close": 50422.0703125
+    },
+    {
+      "timestamp": 1798557900,
+      "close": 50454.1796875
+    },
+    {
+      "timestamp": 1798558200,
+      "close": 50444.62109375
+    },
+    {
+      "timestamp": 1798558500,
+      "close": 50453.5703125
+    },
+    {
+      "timestamp": 1798558800,
+      "close": 50433.48828125
+    },
+    {
+      "timestamp": 1798559100,
+      "close": 50440.51171875
+    },
+    {
+      "timestamp": 1798559400,
+      "close": 50394.3984375
+    },
+    {
+      "timestamp": 1798559700,
+      "close": 50392.94140625
+    },
+    {
+      "timestamp": 1798560000,
+      "close": 50390.421875
+    },
+    {
+      "timestamp": 1798560300,
       "close": 50408.421875
     },
     {
-      "timestamp": 1798468500,
-      "close": 50342.30859375
+      "timestamp": 1798560600,
+      "close": 50410.8515625
     },
     {
-      "timestamp": 1798468800,
-      "close": 50328.1015625
+      "timestamp": 1798560900,
+      "close": 50418.8984375
     },
     {
-      "timestamp": 1798469100,
-      "close": 50390.640625
+      "timestamp": 1798561200,
+      "close": 50415.640625
     },
     {
-      "timestamp": 1798469400,
-      "close": 50375.16015625
+      "timestamp": 1798561500,
+      "close": 50423.19140625
     },
     {
-      "timestamp": 1798469700,
-      "close": 50367.26171875
+      "timestamp": 1798561800,
+      "close": 50409.609375
     },
     {
-      "timestamp": 1798470000,
-      "close": 50346.30859375
+      "timestamp": 1798562100,
+      "close": 50411.078125
     },
     {
-      "timestamp": 1798470300,
-      "close": 50383.859375
+      "timestamp": 1798562400,
+      "close": 50418.890625
     },
     {
-      "timestamp": 1798470600,
-      "close": 50445.8984375
+      "timestamp": 1798562700,
+      "close": 50424.05078125
     },
     {
-      "timestamp": 1798470900,
-      "close": 50432.6015625
+      "timestamp": 1798563000,
+      "close": 50426.5703125
     },
     {
-      "timestamp": 1798471200,
-      "close": 50435.58984375
+      "timestamp": 1798563300,
+      "close": 50426.87109375
     },
     {
-      "timestamp": 1798471500,
-      "close": 50474.96875
+      "timestamp": 1798563600,
+      "close": 50414.2890625
     },
     {
-      "timestamp": 1798471800,
-      "close": 50473.30078125
+      "timestamp": 1798563900,
+      "close": 50408.28125
     },
     {
-      "timestamp": 1798472100,
-      "close": 50468.51953125
+      "timestamp": 1798564200,
+      "close": 50423.25
     },
     {
-      "timestamp": 1798472400,
-      "close": 50429.2890625
+      "timestamp": 1798564500,
+      "close": 50435.05078125
     },
     {
-      "timestamp": 1798472700,
-      "close": 50447.96875
+      "timestamp": 1798564800,
+      "close": 50430.37890625
     },
     {
-      "timestamp": 1798473000,
-      "close": 50426.73046875
+      "timestamp": 1798565100,
+      "close": 50416.96875
     },
     {
-      "timestamp": 1798473300,
-      "close": 50428
+      "timestamp": 1798565400,
+      "close": 50410.12109375
     },
     {
-      "timestamp": 1798473600,
-      "close": 50403.41015625
+      "timestamp": 1798565700,
+      "close": 50415.05859375
     },
     {
-      "timestamp": 1798473900,
-      "close": 50407.37890625
+      "timestamp": 1798566000,
+      "close": 50408.6015625
     },
     {
-      "timestamp": 1798474200,
-      "close": 50445.46875
+      "timestamp": 1798566300,
+      "close": 50413.48046875
     },
     {
-      "timestamp": 1798474500,
-      "close": 50468.1796875
+      "timestamp": 1798566600,
+      "close": 50420.30859375
     },
     {
-      "timestamp": 1798474800,
-      "close": 50457.30859375
+      "timestamp": 1798566900,
+      "close": 50419.0390625
     },
     {
-      "timestamp": 1798475100,
-      "close": 50462.83984375
-    },
-    {
-      "timestamp": 1798475400,
-      "close": 50461.12109375
-    },
-    {
-      "timestamp": 1798475700,
-      "close": 50441.12109375
-    },
-    {
-      "timestamp": 1798476000,
-      "close": 50455.6484375
-    },
-    {
-      "timestamp": 1798476300,
-      "close": 50488.05859375
-    },
-    {
-      "timestamp": 1798476600,
-      "close": 50484.640625
-    },
-    {
-      "timestamp": 1798476900,
-      "close": 50517.3984375
-    },
-    {
-      "timestamp": 1798477200,
-      "close": 50483.1796875
-    },
-    {
-      "timestamp": 1798477500,
-      "close": 50481.30859375
-    },
-    {
-      "timestamp": 1798477800,
-      "close": 50503.828125
-    },
-    {
-      "timestamp": 1798478100,
-      "close": 50504.83984375
-    },
-    {
-      "timestamp": 1798478400,
-      "close": 50513.25
-    },
-    {
-      "timestamp": 1798478700,
-      "close": 50511.51953125
-    },
-    {
-      "timestamp": 1798479000,
-      "close": 50496.48046875
-    },
-    {
-      "timestamp": 1798479300,
-      "close": 50498.1484375
-    },
-    {
-      "timestamp": 1798479600,
-      "close": 50499.12109375
-    },
-    {
-      "timestamp": 1798479900,
-      "close": 50516.109375
-    },
-    {
-      "timestamp": 1798480200,
-      "close": 50495.30078125
-    },
-    {
-      "timestamp": 1798480500,
-      "close": 50501.3984375
-    },
-    {
-      "timestamp": 1798480800,
-      "close": 50484.46875
-    },
-    {
-      "timestamp": 1798481100,
-      "close": 50473.66015625
-    },
-    {
-      "timestamp": 1798481400,
-      "close": 50488.609375
-    },
-    {
-      "timestamp": 1798481700,
-      "close": 50487.55078125
-    },
-    {
-      "timestamp": 1798482000,
-      "close": 50485.73828125
-    },
-    {
-      "timestamp": 1798482300,
-      "close": 50511.3984375
-    },
-    {
-      "timestamp": 1798482600,
-      "close": 50527.01953125
-    },
-    {
-      "timestamp": 1798482900,
-      "close": 50511.890625
-    },
-    {
-      "timestamp": 1798483200,
-      "close": 50529.578125
-    },
-    {
-      "timestamp": 1798483500,
-      "close": 50531.640625
-    },
-    {
-      "timestamp": 1798483800,
-      "close": 50520.171875
-    },
-    {
-      "timestamp": 1798484100,
-      "close": 50508.609375
-    },
-    {
-      "timestamp": 1798484400,
-      "close": 50486.69921875
-    },
-    {
-      "timestamp": 1798484700,
-      "close": 50492.48046875
-    },
-    {
-      "timestamp": 1798485000,
-      "close": 50502.30859375
-    },
-    {
-      "timestamp": 1798485300,
-      "close": 50516.3984375
-    },
-    {
-      "timestamp": 1798485600,
-      "close": 50527.05078125
-    },
-    {
-      "timestamp": 1798485900,
-      "close": 50532.12890625
-    },
-    {
-      "timestamp": 1798486200,
-      "close": 50546.390625
-    },
-    {
-      "timestamp": 1798486500,
-      "close": 50539.12109375
-    },
-    {
-      "timestamp": 1798486800,
-      "close": 50523.1015625
-    },
-    {
-      "timestamp": 1798487100,
-      "close": 50507.87890625
-    },
-    {
-      "timestamp": 1798487400,
-      "close": 50512.5703125
-    },
-    {
-      "timestamp": 1798487700,
-      "close": 50507.9296875
-    },
-    {
-      "timestamp": 1798488000,
-      "close": 50511.23046875
-    },
-    {
-      "timestamp": 1798488300,
-      "close": 50505.78125
-    },
-    {
-      "timestamp": 1798488600,
-      "close": 50511.51171875
-    },
-    {
-      "timestamp": 1798488900,
-      "close": 50523.87109375
-    },
-    {
-      "timestamp": 1798489200,
-      "close": 50525.328125
-    },
-    {
-      "timestamp": 1798489500,
-      "close": 50505.28125
-    },
-    {
-      "timestamp": 1798489800,
-      "close": 50516.01953125
-    },
-    {
-      "timestamp": 1798490100,
-      "close": 50511.75
-    },
-    {
-      "timestamp": 1798490400,
-      "close": 50481.87109375
-    },
-    {
-      "timestamp": 1798490700,
-      "close": 50450.69921875
-    },
-    {
-      "timestamp": 1798491000,
-      "close": 50432.421875
-    },
-    {
-      "timestamp": 1798491300,
-      "close": 50482.25
-    },
-    {
-      "timestamp": 1798491600,
-      "close": 50481.921875
+      "timestamp": 1798567154,
+      "close": 50419.26171875
     }
   ],
   "news": {
-    "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Overnight Amid Cuba Attacks — DIA, IONQ, USAR, AZN In Focus",
-    "publisher": "Stocktwits",
-    "publishedAt": "2026-12-29T02:59:35.000Z"
+    "title": "Update: US Equity Indexes Fall Amid Thin Trading Volumes, Higher Treasury Yields",
+    "publisher": "MT Newswires",
+    "publishedAt": "2026-12-29T17:00:38.000Z"
   },
-  "generatedAt": "2026-12-29T09:32:44.471Z"
+  "generatedAt": "2026-12-29T17:59:15.155Z"
 }
