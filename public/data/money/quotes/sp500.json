@@ -5,12 +5,12 @@
     "displaySymbol": "$S&P"
   },
   "name": "S&P 500",
-  "price": 7389.65,
+  "price": 7331.44,
   "previousClose": 7393.4,
   "dayHigh": 7401.7,
-  "dayLow": 7387.72,
-  "change": -3.75,
-  "changePercent": -0.05072091324694999,
+  "dayLow": 7300.64,
+  "change": -61.960000000000036,
+  "changePercent": -0.8380447426082728,
   "currency": "USD",
   "exchangeName": "SNP",
   "marketState": "",
@@ -45,17 +45,297 @@
     },
     {
       "timestamp": 1798643100,
-      "close": 7390.35009765625
+      "close": 7392.2099609375
     },
     {
-      "timestamp": 1798643275,
-      "close": 7389.64990234375
+      "timestamp": 1798643400,
+      "close": 7392.2900390625
+    },
+    {
+      "timestamp": 1798643700,
+      "close": 7393.75
+    },
+    {
+      "timestamp": 1798644000,
+      "close": 7394.4501953125
+    },
+    {
+      "timestamp": 1798644300,
+      "close": 7384.1298828125
+    },
+    {
+      "timestamp": 1798644600,
+      "close": 7375.669921875
+    },
+    {
+      "timestamp": 1798644900,
+      "close": 7371.1298828125
+    },
+    {
+      "timestamp": 1798645200,
+      "close": 7362.509765625
+    },
+    {
+      "timestamp": 1798645500,
+      "close": 7368.60986328125
+    },
+    {
+      "timestamp": 1798645800,
+      "close": 7368.2099609375
+    },
+    {
+      "timestamp": 1798646100,
+      "close": 7363.990234375
+    },
+    {
+      "timestamp": 1798646400,
+      "close": 7365.58984375
+    },
+    {
+      "timestamp": 1798646700,
+      "close": 7358.06982421875
+    },
+    {
+      "timestamp": 1798647000,
+      "close": 7353.7099609375
+    },
+    {
+      "timestamp": 1798647300,
+      "close": 7355.14013671875
+    },
+    {
+      "timestamp": 1798647600,
+      "close": 7350.47998046875
+    },
+    {
+      "timestamp": 1798647900,
+      "close": 7351.31982421875
+    },
+    {
+      "timestamp": 1798648200,
+      "close": 7352.8798828125
+    },
+    {
+      "timestamp": 1798648500,
+      "close": 7351.27001953125
+    },
+    {
+      "timestamp": 1798648800,
+      "close": 7348.7099609375
+    },
+    {
+      "timestamp": 1798649100,
+      "close": 7345.259765625
+    },
+    {
+      "timestamp": 1798649400,
+      "close": 7349.25
+    },
+    {
+      "timestamp": 1798649700,
+      "close": 7348.009765625
+    },
+    {
+      "timestamp": 1798650000,
+      "close": 7346.330078125
+    },
+    {
+      "timestamp": 1798650300,
+      "close": 7345.75
+    },
+    {
+      "timestamp": 1798650600,
+      "close": 7345.68994140625
+    },
+    {
+      "timestamp": 1798650900,
+      "close": 7348.08984375
+    },
+    {
+      "timestamp": 1798651200,
+      "close": 7349.35009765625
+    },
+    {
+      "timestamp": 1798651500,
+      "close": 7346.669921875
+    },
+    {
+      "timestamp": 1798651800,
+      "close": 7344.919921875
+    },
+    {
+      "timestamp": 1798652100,
+      "close": 7343.8701171875
+    },
+    {
+      "timestamp": 1798652400,
+      "close": 7339.52978515625
+    },
+    {
+      "timestamp": 1798652700,
+      "close": 7336.22021484375
+    },
+    {
+      "timestamp": 1798653000,
+      "close": 7333.0400390625
+    },
+    {
+      "timestamp": 1798653300,
+      "close": 7330.60009765625
+    },
+    {
+      "timestamp": 1798653600,
+      "close": 7333.14990234375
+    },
+    {
+      "timestamp": 1798653900,
+      "close": 7333.919921875
+    },
+    {
+      "timestamp": 1798654200,
+      "close": 7326.39013671875
+    },
+    {
+      "timestamp": 1798654500,
+      "close": 7328.3798828125
+    },
+    {
+      "timestamp": 1798654800,
+      "close": 7328.27001953125
+    },
+    {
+      "timestamp": 1798655100,
+      "close": 7329.25
+    },
+    {
+      "timestamp": 1798655400,
+      "close": 7329.759765625
+    },
+    {
+      "timestamp": 1798655700,
+      "close": 7330.9599609375
+    },
+    {
+      "timestamp": 1798656000,
+      "close": 7328.64990234375
+    },
+    {
+      "timestamp": 1798656300,
+      "close": 7324.89990234375
+    },
+    {
+      "timestamp": 1798656600,
+      "close": 7319.41015625
+    },
+    {
+      "timestamp": 1798656900,
+      "close": 7317.490234375
+    },
+    {
+      "timestamp": 1798657200,
+      "close": 7319.18994140625
+    },
+    {
+      "timestamp": 1798657500,
+      "close": 7320.009765625
+    },
+    {
+      "timestamp": 1798657800,
+      "close": 7316.7099609375
+    },
+    {
+      "timestamp": 1798658100,
+      "close": 7313.3798828125
+    },
+    {
+      "timestamp": 1798658400,
+      "close": 7306.68017578125
+    },
+    {
+      "timestamp": 1798658700,
+      "close": 7304.7001953125
+    },
+    {
+      "timestamp": 1798659000,
+      "close": 7306.52978515625
+    },
+    {
+      "timestamp": 1798659300,
+      "close": 7302.77978515625
+    },
+    {
+      "timestamp": 1798659600,
+      "close": 7310.89013671875
+    },
+    {
+      "timestamp": 1798659900,
+      "close": 7312.31982421875
+    },
+    {
+      "timestamp": 1798660200,
+      "close": 7315.509765625
+    },
+    {
+      "timestamp": 1798660500,
+      "close": 7315.18017578125
+    },
+    {
+      "timestamp": 1798660800,
+      "close": 7310.4599609375
+    },
+    {
+      "timestamp": 1798661100,
+      "close": 7306.6298828125
+    },
+    {
+      "timestamp": 1798661400,
+      "close": 7309.22021484375
+    },
+    {
+      "timestamp": 1798661700,
+      "close": 7317.27978515625
+    },
+    {
+      "timestamp": 1798662000,
+      "close": 7320.97998046875
+    },
+    {
+      "timestamp": 1798662300,
+      "close": 7322.1298828125
+    },
+    {
+      "timestamp": 1798662600,
+      "close": 7326.7998046875
+    },
+    {
+      "timestamp": 1798662900,
+      "close": 7328.85986328125
+    },
+    {
+      "timestamp": 1798663200,
+      "close": 7327.8798828125
+    },
+    {
+      "timestamp": 1798663500,
+      "close": 7334.60009765625
+    },
+    {
+      "timestamp": 1798663800,
+      "close": 7334.9599609375
+    },
+    {
+      "timestamp": 1798664100,
+      "close": 7331.52001953125
+    },
+    {
+      "timestamp": 1798664400,
+      "close": 7331.43994140625
     }
   ],
   "news": {
-    "title": "Stock market today: Dow slips, S&P 500 and Nasdaq waver with Fed minutes, Santa Claus rally in focus",
-    "publisher": "Yahoo Finance",
-    "publishedAt": "2026-12-30T15:06:36.000Z"
+    "title": "Fed Minutes Showed Continued Hawkishness From Policymakers. Stocks Fell For The Third Day in a Row.",
+    "publisher": "International Business Times",
+    "publishedAt": "2026-12-30T21:06:46.000Z"
   },
-  "generatedAt": "2026-12-30T15:07:57.029Z"
+  "generatedAt": "2026-12-30T21:22:15.138Z"
 }
